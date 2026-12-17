@@ -657,6 +657,19 @@ async function init() {
     }
   });
 
+  // Dynamically sync sticky header height so table thead sticks cleanly right underneath
+  const siteHeader = document.querySelector(".site-header");
+  if (siteHeader) {
+    const syncHeaderH = () => {
+      document.documentElement.style.setProperty("--header-height", `${Math.ceil(siteHeader.getBoundingClientRect().height)}px`);
+    };
+    syncHeaderH();
+    if (typeof ResizeObserver !== "undefined") {
+      new ResizeObserver(syncHeaderH).observe(siteHeader);
+    }
+    window.addEventListener("resize", syncHeaderH);
+  }
+
   // Theme toggle
   const themeBtn = document.getElementById("theme-toggle");
   const savedTheme = localStorage.getItem("gwp-theme") || "light";

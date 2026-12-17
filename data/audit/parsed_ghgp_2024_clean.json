@@ -1,0 +1,2324 @@
+[
+  {
+    "page": 2,
+    "category": "Major Greenhouse Gases",
+    "name": "Carbon dioxide",
+    "formula": "CO2",
+    "ar4": 1,
+    "ar5": 1,
+    "ar6": 1
+  },
+  {
+    "page": 2,
+    "category": "Major Greenhouse Gases",
+    "name": "Methane – non-fossil",
+    "formula": "CH4",
+    "ar4": 25,
+    "ar5": 28,
+    "ar6": 27.0
+  },
+  {
+    "page": 2,
+    "category": "Major Greenhouse Gases",
+    "name": "Methane – fossil",
+    "formula": "CH4",
+    "ar4": null,
+    "ar5": 30,
+    "ar6": 29.8
+  },
+  {
+    "page": 2,
+    "category": "Major Greenhouse Gases",
+    "name": "Nitrous oxide",
+    "formula": "N2O",
+    "ar4": 298,
+    "ar5": 265,
+    "ar6": 273
+  },
+  {
+    "page": 2,
+    "category": "Major Greenhouse Gases",
+    "name": "Nitrogen trifluoride",
+    "formula": "NF3",
+    "ar4": 17200,
+    "ar5": 16100,
+    "ar6": 17400
+  },
+  {
+    "page": 2,
+    "category": "Major Greenhouse Gases",
+    "name": "Sulfur hexafluoride",
+    "formula": "SF6",
+    "ar4": 22800,
+    "ar5": 23500,
+    "ar6": 24300
+  },
+  {
+    "page": 2,
+    "category": "Hydrofluorocarbons (includes unsaturated hydrofluorocarbons)*",
+    "name": "HFC-23",
+    "formula": "CHF3",
+    "ar4": 14800,
+    "ar5": 12400,
+    "ar6": 14600
+  },
+  {
+    "page": 2,
+    "category": "Hydrofluorocarbons (includes unsaturated hydrofluorocarbons)*",
+    "name": "HFC-32",
+    "formula": "CH2F2",
+    "ar4": 675,
+    "ar5": 677,
+    "ar6": 771
+  },
+  {
+    "page": 2,
+    "category": "Hydrofluorocarbons (includes unsaturated hydrofluorocarbons)*",
+    "name": "HFC-41",
+    "formula": "CH3F",
+    "ar4": 92,
+    "ar5": 116,
+    "ar6": 135
+  },
+  {
+    "page": 2,
+    "category": "Hydrofluorocarbons (includes unsaturated hydrofluorocarbons)*",
+    "name": "HFC-125",
+    "formula": "CHF2CF3",
+    "ar4": 3500,
+    "ar5": 3170,
+    "ar6": 3740
+  },
+  {
+    "page": 2,
+    "category": "Hydrofluorocarbons (includes unsaturated hydrofluorocarbons)*",
+    "name": "HFC-134",
+    "formula": "CHF2CHF2",
+    "ar4": 1100,
+    "ar5": 1120,
+    "ar6": 1260
+  },
+  {
+    "page": 2,
+    "category": "Hydrofluorocarbons (includes unsaturated hydrofluorocarbons)*",
+    "name": "HFC-134a",
+    "formula": "CH2FCF3",
+    "ar4": 1430,
+    "ar5": 1300,
+    "ar6": 1530
+  },
+  {
+    "page": 2,
+    "category": "Hydrofluorocarbons (includes unsaturated hydrofluorocarbons)*",
+    "name": "HFC-143",
+    "formula": "CH2FCHF2",
+    "ar4": 353,
+    "ar5": 328,
+    "ar6": 364
+  },
+  {
+    "page": 2,
+    "category": "Hydrofluorocarbons (includes unsaturated hydrofluorocarbons)*",
+    "name": "HFC-143a",
+    "formula": "CH3CF3",
+    "ar4": 4470,
+    "ar5": 4800,
+    "ar6": 5810
+  },
+  {
+    "page": 2,
+    "category": "Hydrofluorocarbons (includes unsaturated hydrofluorocarbons)*",
+    "name": "HFC-152",
+    "formula": "CH2FCH2F",
+    "ar4": 53,
+    "ar5": 16,
+    "ar6": 21.5
+  },
+  {
+    "page": 2,
+    "category": "Hydrofluorocarbons (includes unsaturated hydrofluorocarbons)*",
+    "name": "HFC-152a",
+    "formula": "CH3CHF2",
+    "ar4": 124,
+    "ar5": 138,
+    "ar6": 164
+  },
+  {
+    "page": 2,
+    "category": "Hydrofluorocarbons (includes unsaturated hydrofluorocarbons)*",
+    "name": "HFC-161",
+    "formula": "CH3CH2F",
+    "ar4": 12,
+    "ar5": 4,
+    "ar6": 4.84
+  },
+  {
+    "page": 2,
+    "category": "Hydrofluorocarbons (includes unsaturated hydrofluorocarbons)*",
+    "name": "HFC-227ca",
+    "formula": "CF3CF2CHF2",
+    "ar4": null,
+    "ar5": 2640,
+    "ar6": 2980
+  },
+  {
+    "page": 2,
+    "category": "Hydrofluorocarbons (includes unsaturated hydrofluorocarbons)*",
+    "name": "HFC-227ea",
+    "formula": "CF3CHFCF3",
+    "ar4": 3220,
+    "ar5": 3350,
+    "ar6": 3600
+  },
+  {
+    "page": 2,
+    "category": "Hydrofluorocarbons (includes unsaturated hydrofluorocarbons)*",
+    "name": "HFC-236cb",
+    "formula": "CH2FCF2CF3",
+    "ar4": 1340,
+    "ar5": 1210,
+    "ar6": 1350
+  },
+  {
+    "page": 2,
+    "category": "Hydrofluorocarbons (includes unsaturated hydrofluorocarbons)*",
+    "name": "HFC-236ea",
+    "formula": "CHF2CHFCF3",
+    "ar4": 1370,
+    "ar5": 1330,
+    "ar6": 1500
+  },
+  {
+    "page": 2,
+    "category": "Hydrofluorocarbons (includes unsaturated hydrofluorocarbons)*",
+    "name": "HFC-236fa",
+    "formula": "CF3CH2CF3",
+    "ar4": 9810,
+    "ar5": 8060,
+    "ar6": 8690
+  },
+  {
+    "page": 2,
+    "category": "Hydrofluorocarbons (includes unsaturated hydrofluorocarbons)*",
+    "name": "HFC-245ca",
+    "formula": "CH2FCF2CHF2",
+    "ar4": 693,
+    "ar5": 716,
+    "ar6": 787
+  },
+  {
+    "page": 2,
+    "category": "Hydrofluorocarbons (includes unsaturated hydrofluorocarbons)*",
+    "name": "HFC-245cb",
+    "formula": "CF3CF2CH3",
+    "ar4": null,
+    "ar5": 4620,
+    "ar6": 4550
+  },
+  {
+    "page": 2,
+    "category": "Hydrofluorocarbons (includes unsaturated hydrofluorocarbons)*",
+    "name": "HFC-245ea",
+    "formula": "CHF2CHFCHF2",
+    "ar4": null,
+    "ar5": 235,
+    "ar6": 255
+  },
+  {
+    "page": 2,
+    "category": "Hydrofluorocarbons (includes unsaturated hydrofluorocarbons)*",
+    "name": "HFC-245eb",
+    "formula": "CH2FCHFCF3",
+    "ar4": null,
+    "ar5": 290,
+    "ar6": 325
+  },
+  {
+    "page": 2,
+    "category": "Hydrofluorocarbons (includes unsaturated hydrofluorocarbons)*",
+    "name": "HFC-245fa",
+    "formula": "CHF2CH2CF3",
+    "ar4": 1030,
+    "ar5": 858,
+    "ar6": 962
+  },
+  {
+    "page": 2,
+    "category": "Hydrofluorocarbons (includes unsaturated hydrofluorocarbons)*",
+    "name": "HFC-263fb",
+    "formula": "CH3CH2CF3",
+    "ar4": null,
+    "ar5": 76,
+    "ar6": 74.8
+  },
+  {
+    "page": 2,
+    "category": "Hydrofluorocarbons (includes unsaturated hydrofluorocarbons)*",
+    "name": "HFC-272ca",
+    "formula": "CH3CF2CH3",
+    "ar4": null,
+    "ar5": 144,
+    "ar6": 599
+  },
+  {
+    "page": 2,
+    "category": "Hydrofluorocarbons (includes unsaturated hydrofluorocarbons)*",
+    "name": "HFC-329p",
+    "formula": "CHF2CF2CF2CF3",
+    "ar4": null,
+    "ar5": 2360,
+    "ar6": 2890
+  },
+  {
+    "page": 2,
+    "category": "Hydrofluorocarbons (includes unsaturated hydrofluorocarbons)*",
+    "name": "HFC-365mfc",
+    "formula": "CH3CF2CH2CF3",
+    "ar4": 794,
+    "ar5": 804,
+    "ar6": 914
+  },
+  {
+    "page": 2,
+    "category": "Hydrofluorocarbons (includes unsaturated hydrofluorocarbons)*",
+    "name": "HFC-43-10mee",
+    "formula": "CF3CHFCHFCF2CF3",
+    "ar4": 1640,
+    "ar5": 1650,
+    "ar6": 1600
+  },
+  {
+    "page": 2,
+    "category": "Hydrofluorocarbons (includes unsaturated hydrofluorocarbons)*",
+    "name": "HFO-1123",
+    "formula": "CHF=CF2",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 0.005
+  },
+  {
+    "page": 2,
+    "category": "Hydrofluorocarbons (includes unsaturated hydrofluorocarbons)*",
+    "name": "HFO-1132a",
+    "formula": "CH2=CF2",
+    "ar4": null,
+    "ar5": "<1",
+    "ar6": 0.052
+  },
+  {
+    "page": 2,
+    "category": "Hydrofluorocarbons (includes unsaturated hydrofluorocarbons)*",
+    "name": "HFO-1141",
+    "formula": "CH2=CHF",
+    "ar4": null,
+    "ar5": "<1",
+    "ar6": 0.024
+  },
+  {
+    "page": 2,
+    "category": "Hydrofluorocarbons (includes unsaturated hydrofluorocarbons)*",
+    "name": "HFO-1225ye(Z)",
+    "formula": "(Z)-CF3CF=CHF",
+    "ar4": null,
+    "ar5": "<1",
+    "ar6": 0.344
+  },
+  {
+    "page": 2,
+    "category": "Hydrofluorocarbons (includes unsaturated hydrofluorocarbons)*",
+    "name": "HFO-1225ye(E)",
+    "formula": "(E)-CF3CF=CHF",
+    "ar4": null,
+    "ar5": "<1",
+    "ar6": 0.118
+  },
+  {
+    "page": 3,
+    "category": "Hydrofluorocarbons (includes unsaturated hydrofluorocarbons)*",
+    "name": "HFO-1234ze(E)",
+    "formula": "(E)-CF3CH=CHF",
+    "ar4": null,
+    "ar5": "<1",
+    "ar6": 1.37
+  },
+  {
+    "page": 3,
+    "category": "Hydrofluorocarbons (includes unsaturated hydrofluorocarbons)*",
+    "name": "HFO-1234yf",
+    "formula": "CF3CF=CH2",
+    "ar4": null,
+    "ar5": "<1",
+    "ar6": 0.501
+  },
+  {
+    "page": 3,
+    "category": "Hydrofluorocarbons (includes unsaturated hydrofluorocarbons)*",
+    "name": "HFO-1336mzz(E)",
+    "formula": "(E)-CF3CH=CHCF3",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 18
+  },
+  {
+    "page": 3,
+    "category": "Hydrofluorocarbons (includes unsaturated hydrofluorocarbons)*",
+    "name": "HFO-1336mzz(Z)",
+    "formula": "(Z)-CF3CH=CHCF3",
+    "ar4": null,
+    "ar5": 2,
+    "ar6": 2.08
+  },
+  {
+    "page": 3,
+    "category": "Hydrofluorocarbons (includes unsaturated hydrofluorocarbons)*",
+    "name": "HFO-1243zf",
+    "formula": "CF3CH=CH2",
+    "ar4": null,
+    "ar5": "<1",
+    "ar6": 0.261
+  },
+  {
+    "page": 3,
+    "category": "Hydrofluorocarbons (includes unsaturated hydrofluorocarbons)*",
+    "name": "HFO-1345zfc a 3,3,4,4,5,5,6,6,6-nonafluorohex-1-",
+    "formula": "CF3CF2CH=CH2",
+    "ar4": null,
+    "ar5": "<1",
+    "ar6": 0.182
+  },
+  {
+    "page": 3,
+    "category": "Hydrofluorocarbons (includes unsaturated hydrofluorocarbons)*",
+    "name": "ene 3,3,4,4,5,5,6,6,7,7,8,8,8-",
+    "formula": "n-C4F9CH=CH2",
+    "ar4": null,
+    "ar5": "<1",
+    "ar6": 0.204
+  },
+  {
+    "page": 3,
+    "category": "Hydrofluorocarbons (includes unsaturated hydrofluorocarbons)*",
+    "name": "tridecafluorooct-1-ene 3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,10-",
+    "formula": "n-C6F13CH=CH2",
+    "ar4": null,
+    "ar5": "<1",
+    "ar6": 0.162
+  },
+  {
+    "page": 3,
+    "category": "Hydrofluorocarbons (includes unsaturated hydrofluorocarbons)*",
+    "name": "heptadecafluorodec-1-ene 3,3,3-trifluoro-2-(trifluoromethyl)",
+    "formula": "n-C8F17CH=CH2",
+    "ar4": null,
+    "ar5": "<1",
+    "ar6": 0.141
+  },
+  {
+    "page": 3,
+    "category": "Hydrofluorocarbons (includes unsaturated hydrofluorocarbons)*",
+    "name": "prop-1-ene",
+    "formula": "(CF3)2C=CH2cyc (-",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 0.377
+  },
+  {
+    "page": 3,
+    "category": "Hydrofluorocarbons (includes unsaturated hydrofluorocarbons)*",
+    "name": "1,1,2,2,3,3-hexafluorocyclopentane 1,1,2,2,3,3,4-",
+    "formula": "CF2CF2CF2CH2CH2-)cyc (-",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 120
+  },
+  {
+    "page": 3,
+    "category": "Hydrofluorocarbons (includes unsaturated hydrofluorocarbons)*",
+    "name": "heptafluorocyclopentane 1,3,3,4,4,5,5-heptafluoro-",
+    "formula": "CF2CF2CF2CHFCH2-)cyc (-",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 231
+  },
+  {
+    "page": 3,
+    "category": "Hydrofluorocarbons (includes unsaturated hydrofluorocarbons)*",
+    "name": "cyclopentene (4s,5s)-1,1,2,2,3,3,4,5-",
+    "formula": "CF2CF2CF2CF=CH-)trans-cyc (-",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 45.1
+  },
+  {
+    "page": 3,
+    "category": "Hydrofluorocarbons (includes unsaturated hydrofluorocarbons)*",
+    "name": "octafluorocyclopentane",
+    "formula": "CF2CF2CF2CHFCHF-)",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 258
+  },
+  {
+    "page": 3,
+    "category": "Hydrofluorocarbons (includes unsaturated hydrofluorocarbons)*",
+    "name": "HFO-1438ezy(E)",
+    "formula": "(E)-(CF3)2CFCH=CHF",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 8.22
+  },
+  {
+    "page": 3,
+    "category": "Hydrofluorocarbons (includes unsaturated hydrofluorocarbons)*",
+    "name": "HFO-1447fz",
+    "formula": "CF3(CF2)2CH=CH2",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 0.24
+  },
+  {
+    "page": 3,
+    "category": "Hydrofluorocarbons (includes unsaturated hydrofluorocarbons)*",
+    "name": "1,3,3,4,4-pentafluorocyclobutene",
+    "formula": "cyc (-CH=CFCF2CF2-)",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 92.4
+  },
+  {
+    "page": 3,
+    "category": "Hydrofluorocarbons (includes unsaturated hydrofluorocarbons)*",
+    "name": "3,3,4,4-tetrafluorocyclobutene",
+    "formula": "cyc (-CH=CHCF2CF2-)",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 25.6
+  },
+  {
+    "page": 3,
+    "category": "Fully Fluorinated Species",
+    "name": "PFC-14",
+    "formula": "CF4",
+    "ar4": 7390,
+    "ar5": 6630,
+    "ar6": 7380
+  },
+  {
+    "page": 3,
+    "category": "Fully Fluorinated Species",
+    "name": "PFC-116",
+    "formula": "C2F6",
+    "ar4": 12200,
+    "ar5": 11100,
+    "ar6": 12400
+  },
+  {
+    "page": 3,
+    "category": "Fully Fluorinated Species",
+    "name": "PFC-218",
+    "formula": "C3F8",
+    "ar4": 8830,
+    "ar5": 8900,
+    "ar6": 9290
+  },
+  {
+    "page": 3,
+    "category": "Fully Fluorinated Species",
+    "name": "PFC-c216",
+    "formula": "c-C3F6",
+    "ar4": ">17340",
+    "ar5": 9200,
+    "ar6": null
+  },
+  {
+    "page": 3,
+    "category": "Fully Fluorinated Species",
+    "name": "PFC-C-318 (PFC-318)",
+    "formula": "cyc (-CF2CF2CF2CF2-)",
+    "ar4": 10300,
+    "ar5": 9540,
+    "ar6": 10200
+  },
+  {
+    "page": 3,
+    "category": "Fully Fluorinated Species",
+    "name": "PFC-31-10",
+    "formula": "n-C4F10",
+    "ar4": 8860,
+    "ar5": 9200,
+    "ar6": 10000
+  },
+  {
+    "page": 3,
+    "category": "Fully Fluorinated Species",
+    "name": "PFC-41-12",
+    "formula": "n-C5F12",
+    "ar4": 9160,
+    "ar5": 8550,
+    "ar6": 9220
+  },
+  {
+    "page": 3,
+    "category": "Fully Fluorinated Species",
+    "name": "PFC-51-14",
+    "formula": "n-C6F14",
+    "ar4": 9300,
+    "ar5": 7910,
+    "ar6": 8620
+  },
+  {
+    "page": 3,
+    "category": "Fully Fluorinated Species",
+    "name": "PFC-61-16",
+    "formula": "n-C7F16",
+    "ar4": null,
+    "ar5": 7820,
+    "ar6": 8410
+  },
+  {
+    "page": 3,
+    "category": "Fully Fluorinated Species",
+    "name": "PFC-71-18",
+    "formula": "n-C8F18",
+    "ar4": null,
+    "ar5": 7620,
+    "ar6": 8260
+  },
+  {
+    "page": 3,
+    "category": "Fully Fluorinated Species",
+    "name": "PFC-91-18",
+    "formula": "C10F18",
+    "ar4": ">7500",
+    "ar5": 7190,
+    "ar6": 7480
+  },
+  {
+    "page": 3,
+    "category": "Fully Fluorinated Species",
+    "name": "PFC-1114",
+    "formula": "CF2=CF2",
+    "ar4": null,
+    "ar5": "<1",
+    "ar6": 0.004
+  },
+  {
+    "page": 3,
+    "category": "Fully Fluorinated Species",
+    "name": "PFC-1216",
+    "formula": "CF3CF=CF2",
+    "ar4": null,
+    "ar5": "<1",
+    "ar6": 0.09
+  },
+  {
+    "page": 3,
+    "category": "Fully Fluorinated Species",
+    "name": "Pentadecafluorotriethylamine",
+    "formula": "N(C2F5)3",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 10300
+  },
+  {
+    "page": 4,
+    "category": "Fully Fluorinated Species",
+    "name": "Heptacosafluorotributylamine",
+    "formula": "N(CF2CF2CF2CF3)3",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 8490
+  },
+  {
+    "page": 4,
+    "category": "Fully Fluorinated Species",
+    "name": "Perfluorotripentylamine",
+    "formula": "N(CF2CF2CF2CF2CF3)3",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 7260
+  },
+  {
+    "page": 4,
+    "category": "Fully Fluorinated Species",
+    "name": "Heptafluoroisobutyronitrile",
+    "formula": "(CF3)2CFCN",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 2750
+  },
+  {
+    "page": 4,
+    "category": "Fully Fluorinated Species",
+    "name": "Trifluoromethylsulfur pentafluoride",
+    "formula": "SF5CF3",
+    "ar4": 17700,
+    "ar5": 17400,
+    "ar6": 18500
+  },
+  {
+    "page": 4,
+    "category": "Fully Fluorinated Species",
+    "name": "Sulfuryl fluoride",
+    "formula": "SO2F2",
+    "ar4": null,
+    "ar5": 4090,
+    "ar6": 4630
+  },
+  {
+    "page": 4,
+    "category": "Fully Fluorinated Species",
+    "name": "Hexafluoro-cyclobutene Octafluoro-cyclopentene",
+    "formula": "cyc (-CF=CFCF2CF2-)cyc (-",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 126
+  },
+  {
+    "page": 4,
+    "category": "Fully Fluorinated Species",
+    "name": "(Perfluorocyclopentene) 1,1,2,2,3,3,4,4,4a,5,5,6,6,7,7,8,8,8a-",
+    "formula": "CF=CFCF2CF2CF2-)",
+    "ar4": null,
+    "ar5": 2,
+    "ar6": 78.1
+  },
+  {
+    "page": 4,
+    "category": "Fully Fluorinated Species",
+    "name": "octadecafluoronaphthalene (Perfluorodecalin (cis)) 1,1,2,2,3,3,4,4,4a,5,5,6,6,7,7,8,8,8a-",
+    "formula": "(Z)-C10F18",
+    "ar4": null,
+    "ar5": 7240,
+    "ar6": 7800
+  },
+  {
+    "page": 4,
+    "category": "Fully Fluorinated Species",
+    "name": "octadecafluoronaphthalene (Perfluorodecalin (trans))",
+    "formula": "(E)-C10F18",
+    "ar4": null,
+    "ar5": 6290,
+    "ar6": 7120
+  },
+  {
+    "page": 4,
+    "category": "Fully Fluorinated Species",
+    "name": "1,1,2,3,4,4-hexafluorobuta-1,3-diene",
+    "formula": "CF2=CFCF=CF2",
+    "ar4": null,
+    "ar5": "<1",
+    "ar6": 0.004
+  },
+  {
+    "page": 4,
+    "category": "Fully Fluorinated Species",
+    "name": "Octafluoro-1-butene",
+    "formula": "CF3CF2CF=CF2",
+    "ar4": null,
+    "ar5": "<1",
+    "ar6": 0.102
+  },
+  {
+    "page": 4,
+    "category": "Fully Fluorinated Species",
+    "name": "Octafluoro-2-butene",
+    "formula": "CF3CF=CFCF3",
+    "ar4": null,
+    "ar5": 2,
+    "ar6": 1.97
+  },
+  {
+    "page": 5,
+    "category": "Chlorofluorocarbons",
+    "name": "CFC-11",
+    "formula": "CCl3F",
+    "ar4": 4750,
+    "ar5": 4660,
+    "ar6": 6230
+  },
+  {
+    "page": 5,
+    "category": "Chlorofluorocarbons",
+    "name": "CFC-12",
+    "formula": "CCl2F2",
+    "ar4": 10900,
+    "ar5": 10200,
+    "ar6": 12500
+  },
+  {
+    "page": 5,
+    "category": "Chlorofluorocarbons",
+    "name": "CFC-13",
+    "formula": "CClF3",
+    "ar4": 14400,
+    "ar5": 13900,
+    "ar6": 16200
+  },
+  {
+    "page": 5,
+    "category": "Chlorofluorocarbons",
+    "name": "CFC-112",
+    "formula": "CCl2FCCl2F",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 4620
+  },
+  {
+    "page": 5,
+    "category": "Chlorofluorocarbons",
+    "name": "CFC-112a",
+    "formula": "CCl3CClF2",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 3550
+  },
+  {
+    "page": 5,
+    "category": "Chlorofluorocarbons",
+    "name": "CFC-113",
+    "formula": "CCl2FCClF2",
+    "ar4": 6130,
+    "ar5": 5820,
+    "ar6": 6520
+  },
+  {
+    "page": 5,
+    "category": "Chlorofluorocarbons",
+    "name": "CFC-113a",
+    "formula": "CCl3CF3",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 3930
+  },
+  {
+    "page": 5,
+    "category": "Chlorofluorocarbons",
+    "name": "CFC-114",
+    "formula": "CClF2CClF2",
+    "ar4": 10000,
+    "ar5": 8590,
+    "ar6": 9430
+  },
+  {
+    "page": 5,
+    "category": "Chlorofluorocarbons",
+    "name": "CFC-114a",
+    "formula": "CCl2FCF3",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 7420
+  },
+  {
+    "page": 5,
+    "category": "Chlorofluorocarbons",
+    "name": "CFC-115",
+    "formula": "CClF2CF3trans cyc (-",
+    "ar4": 7370,
+    "ar5": 7670,
+    "ar6": 9600
+  },
+  {
+    "page": 5,
+    "category": "Chlorofluorocarbons",
+    "name": "E-R316c cis",
+    "formula": "CClFCF2CF2CClF-)cyc (-CClFCF2CF2CClF-",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 4230
+  },
+  {
+    "page": 5,
+    "category": "Chlorofluorocarbons",
+    "name": "CFC 1112",
+    "formula": "CClF=CClF",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 0.126
+  },
+  {
+    "page": 5,
+    "category": "Chlorofluorocarbons",
+    "name": "CFC 1112a Hydrochlorofluorocarbon (includes",
+    "formula": "CCl2=CF2unsaturated species)*",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 0.021
+  },
+  {
+    "page": 5,
+    "category": "Chlorofluorocarbons",
+    "name": "HCFC-21",
+    "formula": "CHCl2F",
+    "ar4": 151,
+    "ar5": 148,
+    "ar6": 160
+  },
+  {
+    "page": 5,
+    "category": "Chlorofluorocarbons",
+    "name": "HCFC-22",
+    "formula": "CHClF2",
+    "ar4": 1810,
+    "ar5": 1760,
+    "ar6": 1960
+  },
+  {
+    "page": 5,
+    "category": "Chlorofluorocarbons",
+    "name": "HCFC-31",
+    "formula": "CH2ClF",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 79.4
+  },
+  {
+    "page": 5,
+    "category": "Chlorofluorocarbons",
+    "name": "HCFC-121",
+    "formula": "CHCl2CCl2F",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 58.3
+  },
+  {
+    "page": 5,
+    "category": "Chlorofluorocarbons",
+    "name": "HCFC-122",
+    "formula": "CHCl2CClF2",
+    "ar4": null,
+    "ar5": 59,
+    "ar6": 56.4
+  },
+  {
+    "page": 5,
+    "category": "Chlorofluorocarbons",
+    "name": "HCFC-122a",
+    "formula": "CHClFCCl2F",
+    "ar4": null,
+    "ar5": 258,
+    "ar6": 245
+  },
+  {
+    "page": 5,
+    "category": "Chlorofluorocarbons",
+    "name": "HCFC-123",
+    "formula": "CHCl2CF3",
+    "ar4": 77,
+    "ar5": 79,
+    "ar6": 90.4
+  },
+  {
+    "page": 5,
+    "category": "Chlorofluorocarbons",
+    "name": "HCFC-123a",
+    "formula": "CHClFCClF2",
+    "ar4": null,
+    "ar5": 370,
+    "ar6": 395
+  },
+  {
+    "page": 5,
+    "category": "Chlorofluorocarbons",
+    "name": "HCFC-124",
+    "formula": "CHClFCF3",
+    "ar4": 609,
+    "ar5": 527,
+    "ar6": 597
+  },
+  {
+    "page": 5,
+    "category": "Chlorofluorocarbons",
+    "name": "HCFC-124a",
+    "formula": "CHF2CClF2",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 2070
+  },
+  {
+    "page": 5,
+    "category": "Chlorofluorocarbons",
+    "name": "HCFC-132",
+    "formula": "CHClFCHClF",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 122
+  },
+  {
+    "page": 5,
+    "category": "Chlorofluorocarbons",
+    "name": "HCFC-132a",
+    "formula": "CHCl2CHF2",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 70.4
+  },
+  {
+    "page": 5,
+    "category": "Chlorofluorocarbons",
+    "name": "HCFC-132c",
+    "formula": "CH2FCCl2F",
+    "ar4": null,
+    "ar5": 338,
+    "ar6": 342
+  },
+  {
+    "page": 5,
+    "category": "Chlorofluorocarbons",
+    "name": "HCFC-133a",
+    "formula": "CH2ClCF3",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 388
+  },
+  {
+    "page": 5,
+    "category": "Chlorofluorocarbons",
+    "name": "HCFC-141",
+    "formula": "CH2ClCHClF",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 46.6
+  },
+  {
+    "page": 5,
+    "category": "Chlorofluorocarbons",
+    "name": "HCFC-141b",
+    "formula": "CH3CCl2F",
+    "ar4": 725,
+    "ar5": 782,
+    "ar6": 860
+  },
+  {
+    "page": 5,
+    "category": "Chlorofluorocarbons",
+    "name": "HCFC-142b",
+    "formula": "CH3CClF2",
+    "ar4": 2310,
+    "ar5": 1980,
+    "ar6": 2300
+  },
+  {
+    "page": 5,
+    "category": "Chlorofluorocarbons",
+    "name": "HCFC-225ca",
+    "formula": "CHCl2CF2CF3",
+    "ar4": 122,
+    "ar5": 127,
+    "ar6": 137
+  },
+  {
+    "page": 5,
+    "category": "Chlorofluorocarbons",
+    "name": "HCFC-225cb",
+    "formula": "CHClFCF2CClF2",
+    "ar4": 595,
+    "ar5": 525,
+    "ar6": 568
+  },
+  {
+    "page": 5,
+    "category": "Chlorofluorocarbons",
+    "name": "HCFO-1233zd(E)",
+    "formula": "(E)-CF3CH=CHCl",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 3.88
+  },
+  {
+    "page": 5,
+    "category": "Chlorofluorocarbons",
+    "name": "HCFO-1233zd(Z)",
+    "formula": "(Z)-CF3CH=CHCl",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 0.454
+  },
+  {
+    "page": 6,
+    "category": "Chlorofluorocarbons",
+    "name": "(e)-1-chloro-2-fluoroethene (E)-1-chloro-3,3,3-trifluoroprop-1-",
+    "formula": "(E/Z)-CHCl=CHF",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 0.004
+  },
+  {
+    "page": 6,
+    "category": "Chlorofluorocarbons",
+    "name": "ene",
+    "formula": "trans-CF3CH=CHCl",
+    "ar4": null,
+    "ar5": 1,
+    "ar6": null
+  },
+  {
+    "page": 6,
+    "category": "Chlorocarbons and Hydrochlorocarbons",
+    "name": "Methyl chloroform",
+    "formula": "CH3CCl3",
+    "ar4": 146,
+    "ar5": 160,
+    "ar6": 161
+  },
+  {
+    "page": 6,
+    "category": "Chlorocarbons and Hydrochlorocarbons",
+    "name": "Methyl chloride",
+    "formula": "CH3Cl",
+    "ar4": 13,
+    "ar5": 12,
+    "ar6": 5.54
+  },
+  {
+    "page": 6,
+    "category": "Chlorocarbons and Hydrochlorocarbons",
+    "name": "Methylene chloride",
+    "formula": "CH2Cl2",
+    "ar4": 9,
+    "ar5": 9,
+    "ar6": 11.2
+  },
+  {
+    "page": 6,
+    "category": "Chlorocarbons and Hydrochlorocarbons",
+    "name": "Chloroform",
+    "formula": "CHCl3",
+    "ar4": 31,
+    "ar5": 16,
+    "ar6": 20.6
+  },
+  {
+    "page": 6,
+    "category": "Chlorocarbons and Hydrochlorocarbons",
+    "name": "Chloroethane",
+    "formula": "CH3CH2Cl",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 0.481
+  },
+  {
+    "page": 6,
+    "category": "Chlorocarbons and Hydrochlorocarbons",
+    "name": "1,2-dichloroethane",
+    "formula": "CH2ClCH2Cl",
+    "ar4": null,
+    "ar5": "<1",
+    "ar6": 1.3
+  },
+  {
+    "page": 6,
+    "category": "Chlorocarbons and Hydrochlorocarbons",
+    "name": "1,1,2-trichloroethene",
+    "formula": "CHCl=CCl2",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 0.044
+  },
+  {
+    "page": 6,
+    "category": "Chlorocarbons and Hydrochlorocarbons",
+    "name": "1,1,2,2-tetrachloroethene",
+    "formula": "CCl2=CCl2",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 6.34
+  },
+  {
+    "page": 6,
+    "category": "Chlorocarbons and Hydrochlorocarbons",
+    "name": "2-chloropropane",
+    "formula": "CH3CHClCH3",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 0.18
+  },
+  {
+    "page": 6,
+    "category": "Chlorocarbons and Hydrochlorocarbons",
+    "name": "1-chlorobutane",
+    "formula": "CH3(CH2)2CH2Cl",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 0.007
+  },
+  {
+    "page": 6,
+    "category": "Bromocarbons, Hydrobromocarbons and Halons",
+    "name": "Methyl bromide",
+    "formula": "CH3Br",
+    "ar4": 5,
+    "ar5": 2,
+    "ar6": 2.43
+  },
+  {
+    "page": 6,
+    "category": "Bromocarbons, Hydrobromocarbons and Halons",
+    "name": "Methylene bromide",
+    "formula": "CH2Br2",
+    "ar4": 2,
+    "ar5": 1,
+    "ar6": 1.51
+  },
+  {
+    "page": 6,
+    "category": "Bromocarbons, Hydrobromocarbons and Halons",
+    "name": "Halon-1201",
+    "formula": "CHBrF2",
+    "ar4": 404,
+    "ar5": 376,
+    "ar6": 380
+  },
+  {
+    "page": 6,
+    "category": "Bromocarbons, Hydrobromocarbons and Halons",
+    "name": "Halon-1202",
+    "formula": "CBr2F2",
+    "ar4": null,
+    "ar5": 231,
+    "ar6": 216
+  },
+  {
+    "page": 6,
+    "category": "Bromocarbons, Hydrobromocarbons and Halons",
+    "name": "Halon-1211",
+    "formula": "CBrClF2",
+    "ar4": 1890,
+    "ar5": 1750,
+    "ar6": 1930
+  },
+  {
+    "page": 6,
+    "category": "Bromocarbons, Hydrobromocarbons and Halons",
+    "name": "Halon-1301",
+    "formula": "CBrF3",
+    "ar4": 7140,
+    "ar5": 6290,
+    "ar6": 7200
+  },
+  {
+    "page": 6,
+    "category": "Bromocarbons, Hydrobromocarbons and Halons",
+    "name": "Halon-2301",
+    "formula": "CH2BrCF3",
+    "ar4": null,
+    "ar5": 173,
+    "ar6": 177
+  },
+  {
+    "page": 6,
+    "category": "Bromocarbons, Hydrobromocarbons and Halons",
+    "name": "Halon-2311",
+    "formula": "CHBrClCF3",
+    "ar4": null,
+    "ar5": 41,
+    "ar6": 45
+  },
+  {
+    "page": 6,
+    "category": "Bromocarbons, Hydrobromocarbons and Halons",
+    "name": "Halon-2401",
+    "formula": "CHBrFCF3",
+    "ar4": null,
+    "ar5": 184,
+    "ar6": 201
+  },
+  {
+    "page": 6,
+    "category": "Bromocarbons, Hydrobromocarbons and Halons",
+    "name": "Halon-2402",
+    "formula": "CBrF2CBrF2",
+    "ar4": 1640,
+    "ar5": 1470,
+    "ar6": 2170
+  },
+  {
+    "page": 6,
+    "category": "Bromocarbons, Hydrobromocarbons and Halons",
+    "name": "Tribromomethane",
+    "formula": "CHBr3",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 0.25
+  },
+  {
+    "page": 6,
+    "category": "Bromocarbons, Hydrobromocarbons and Halons",
+    "name": "Halon-1011",
+    "formula": "CH2BrCl",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 4.74
+  },
+  {
+    "page": 6,
+    "category": "Bromocarbons, Hydrobromocarbons and Halons",
+    "name": "Bromoethane",
+    "formula": "CH3CH2Br",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 0.487
+  },
+  {
+    "page": 6,
+    "category": "Bromocarbons, Hydrobromocarbons and Halons",
+    "name": "1,2-dibromoethane",
+    "formula": "CH2BrCH2Br",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 1.02
+  },
+  {
+    "page": 6,
+    "category": "Bromocarbons, Hydrobromocarbons and Halons",
+    "name": "1-bromopropane",
+    "formula": "CH3CH2CH2Br",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 0.052
+  },
+  {
+    "page": 6,
+    "category": "Bromocarbons, Hydrobromocarbons and Halons",
+    "name": "2-bromopropane",
+    "formula": "CH3CHBrCH3",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 0.126
+  },
+  {
+    "page": 6,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "HFE-125",
+    "formula": "CHF2OCF3",
+    "ar4": 14900,
+    "ar5": 12400,
+    "ar6": 14300
+  },
+  {
+    "page": 6,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "HFE-134",
+    "formula": "CHF2OCHF2",
+    "ar4": 6320,
+    "ar5": 5560,
+    "ar6": 6630
+  },
+  {
+    "page": 6,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "HFE-143a",
+    "formula": "CH3OCF3",
+    "ar4": 756,
+    "ar5": 523,
+    "ar6": 616
+  },
+  {
+    "page": 6,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "HFE-227ea",
+    "formula": "CF3CHFOCF3",
+    "ar4": 1540,
+    "ar5": 6450,
+    "ar6": 7520
+  },
+  {
+    "page": 6,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "HCFE-235ca2",
+    "formula": "CHF2OCF2CHFCl",
+    "ar4": null,
+    "ar5": 583,
+    "ar6": 654
+  },
+  {
+    "page": 6,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "HCFE-235da2",
+    "formula": "CHF2OCHClCF3",
+    "ar4": 350,
+    "ar5": 491,
+    "ar6": 539
+  },
+  {
+    "page": 6,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "HFE-236ea2",
+    "formula": "CHF2OCHFCF3",
+    "ar4": 989,
+    "ar5": 1790,
+    "ar6": 2590
+  },
+  {
+    "page": 7,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "HFE-236fa",
+    "formula": "CF3CH2OCF3",
+    "ar4": 487,
+    "ar5": 979,
+    "ar6": 1100
+  },
+  {
+    "page": 7,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "HFE-245cb2",
+    "formula": "CF3CF2OCH3",
+    "ar4": 708,
+    "ar5": 654,
+    "ar6": 747
+  },
+  {
+    "page": 7,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "HFE-245fa1",
+    "formula": "CHF2CH2OCF3",
+    "ar4": 286,
+    "ar5": 828,
+    "ar6": 934
+  },
+  {
+    "page": 7,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "HFE-245fa2",
+    "formula": "CHF2OCH2CF3",
+    "ar4": 659,
+    "ar5": 812,
+    "ar6": 878
+  },
+  {
+    "page": 7,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "2,2,3,3,3-pentafluoropropan-1-ol",
+    "formula": "CF3CF2CH2OH",
+    "ar4": 42,
+    "ar5": 19,
+    "ar6": 34
+  },
+  {
+    "page": 7,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "HFE-254cb1",
+    "formula": "CH3OCF2CHF2",
+    "ar4": null,
+    "ar5": 301,
+    "ar6": 328
+  },
+  {
+    "page": 7,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "HFE-254cb2",
+    "formula": "CH3OCF2CHF2",
+    "ar4": 359,
+    "ar5": null,
+    "ar6": null
+  },
+  {
+    "page": 7,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "HFE-236ca",
+    "formula": "CHF2OCF2CHF2",
+    "ar4": null,
+    "ar5": 4240,
+    "ar6": null
+  },
+  {
+    "page": 7,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "HFE-263mf (HFE-263fb2)",
+    "formula": "CF3CH2OCH3",
+    "ar4": 11,
+    "ar5": 1,
+    "ar6": 2.06
+  },
+  {
+    "page": 7,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "HFE-263m1",
+    "formula": "CF3OCH2CH3",
+    "ar4": null,
+    "ar5": 29,
+    "ar6": 29.2
+  },
+  {
+    "page": 7,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "HFE-365mcf2",
+    "formula": "CF3CF2OCH2CH3",
+    "ar4": null,
+    "ar5": 58,
+    "ar6": null
+  },
+  {
+    "page": 7,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "3,3,3-trifluoropropan-1-ol",
+    "formula": "CF3CH2CH2OH",
+    "ar4": null,
+    "ar5": "<1",
+    "ar6": 0.62
+  },
+  {
+    "page": 7,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "HFE-329mcc2",
+    "formula": "CHF2CF2OCF2CF3",
+    "ar4": 919,
+    "ar5": 3070,
+    "ar6": 3770
+  },
+  {
+    "page": 7,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "HFE-338mmz1",
+    "formula": "(CF3)2CHOCHF2",
+    "ar4": null,
+    "ar5": 2620,
+    "ar6": 3040
+  },
+  {
+    "page": 7,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "HFE-338mcf2",
+    "formula": "CF3CH2OCF2CF3",
+    "ar4": 552,
+    "ar5": 929,
+    "ar6": 1040
+  },
+  {
+    "page": 7,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "HFE-347mmz1",
+    "formula": "(CF3)2CHOCH2F",
+    "ar4": null,
+    "ar5": 216,
+    "ar6": 195
+  },
+  {
+    "page": 7,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "HFE-347mcc3",
+    "formula": "CH3OCF2CF2CF3",
+    "ar4": 575,
+    "ar5": 530,
+    "ar6": 576
+  },
+  {
+    "page": 7,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "HFE-347mcf2",
+    "formula": "CHF2CH2OCF2CF3",
+    "ar4": 374,
+    "ar5": 854,
+    "ar6": 963
+  },
+  {
+    "page": 7,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "HFE-347pcf2",
+    "formula": "CHF2CF2OCH2CF3",
+    "ar4": 580,
+    "ar5": 889,
+    "ar6": 980
+  },
+  {
+    "page": 7,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "HFE-347mmy1",
+    "formula": "(CF3)2CFOCH3",
+    "ar4": 343,
+    "ar5": 363,
+    "ar6": 392
+  },
+  {
+    "page": 7,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "HFE-356mec3",
+    "formula": "CH3OCF2CHFCF3",
+    "ar4": 101,
+    "ar5": 387,
+    "ar6": 264
+  },
+  {
+    "page": 7,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "HFE-356mff2",
+    "formula": "CF3CH2OCH2CF3",
+    "ar4": null,
+    "ar5": 17,
+    "ar6": 24.4
+  },
+  {
+    "page": 7,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "HFE-356pcf2",
+    "formula": "CHF2CH2OCF2CHF2",
+    "ar4": 265,
+    "ar5": 719,
+    "ar6": 831
+  },
+  {
+    "page": 7,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "HFE-356pcf3",
+    "formula": "CHF2OCH2CF2CHF2",
+    "ar4": 502,
+    "ar5": 446,
+    "ar6": 484
+  },
+  {
+    "page": 7,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "HFE-356pcc3",
+    "formula": "CH3OCF2CF2CHF2",
+    "ar4": 110,
+    "ar5": 413,
+    "ar6": 277
+  },
+  {
+    "page": 7,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "HFE-356mmz1",
+    "formula": "(CF3)2CHOCH3",
+    "ar4": 27,
+    "ar5": 14,
+    "ar6": 8.13
+  },
+  {
+    "page": 7,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "HFE-365mcf3",
+    "formula": "CF3CF2CH2OCH3",
+    "ar4": 11,
+    "ar5": "<1",
+    "ar6": 1.6
+  },
+  {
+    "page": 7,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "HFE-374pc2",
+    "formula": "CHF2CF2OCH2CH3",
+    "ar4": 557,
+    "ar5": 627,
+    "ar6": 12.5
+  },
+  {
+    "page": 7,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "4,4,4-trifluorobutan-1-ol 2,2,3,3,4,4,5,5-",
+    "formula": "CF3(CH2)2CH2OH",
+    "ar4": null,
+    "ar5": "<1",
+    "ar6": 0.049
+  },
+  {
+    "page": 7,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "cyc octafluorocyclopentan-1-ol",
+    "formula": "(-(CF2)4CH(OH)-)",
+    "ar4": null,
+    "ar5": 13,
+    "ar6": 13.6
+  },
+  {
+    "page": 7,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "HFE-43-10pccc124",
+    "formula": "CHF2OCF2OCF2CF2OCHF2",
+    "ar4": 1870,
+    "ar5": 2820,
+    "ar6": 3220
+  },
+  {
+    "page": 7,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "HFE-449s1",
+    "formula": "C4F9OCH3",
+    "ar4": null,
+    "ar5": 421,
+    "ar6": 460
+  },
+  {
+    "page": 7,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "HFE-449sl",
+    "formula": "C4F9OCH3",
+    "ar4": 297,
+    "ar5": null,
+    "ar6": null
+  },
+  {
+    "page": 7,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "n-HFE-7100",
+    "formula": "CF3CF2CF2CF2OCH3",
+    "ar4": null,
+    "ar5": 486,
+    "ar6": 544
+  },
+  {
+    "page": 7,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "n-HFE-7200",
+    "formula": "n-C4F9OC2H5",
+    "ar4": null,
+    "ar5": 65,
+    "ar6": null
+  },
+  {
+    "page": 7,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "i-HFE-7100",
+    "formula": "(CF3)2CFCF2OCH3",
+    "ar4": null,
+    "ar5": 407,
+    "ar6": 437
+  },
+  {
+    "page": 7,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "HFE-569sf2",
+    "formula": "C4F9OC2H5",
+    "ar4": 59,
+    "ar5": 57,
+    "ar6": 60.7
+  },
+  {
+    "page": 7,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "i-HFE-7200",
+    "formula": "(CF3)2CFCF2OCH2CH3(CF3)2CFCFOC2H5CF2CF2C",
+    "ar4": null,
+    "ar5": 44,
+    "ar6": 34.3
+  },
+  {
+    "page": 8,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "HFE-236ca12",
+    "formula": "CHF2OCF2OCHF2",
+    "ar4": 2800,
+    "ar5": 5350,
+    "ar6": 6060
+  },
+  {
+    "page": 8,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "HFE-338pcc13",
+    "formula": "CHF2OCF2CF2OCHF2",
+    "ar4": 1500,
+    "ar5": 2910,
+    "ar6": 3320
+  },
+  {
+    "page": 8,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "1,1,1,3,3,3-hexafluoropropan-2-ol",
+    "formula": "(CF3)2CHOH",
+    "ar4": 195,
+    "ar5": 182,
+    "ar6": 206
+  },
+  {
+    "page": 8,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "HG-02",
+    "formula": "CHF2(OCF2CF2)2OCHF2",
+    "ar4": null,
+    "ar5": 2730,
+    "ar6": 5730
+  },
+  {
+    "page": 8,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "HG-03",
+    "formula": "CHF2(OCF2CF2)3OCHF2",
+    "ar4": null,
+    "ar5": 2850,
+    "ar6": 5350
+  },
+  {
+    "page": 8,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "HG-20",
+    "formula": "HF2C–(OCF2)2–OCF2HHF2C–OCF2CF2OC-",
+    "ar4": null,
+    "ar5": 5300,
+    "ar6": null
+  },
+  {
+    "page": 8,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "HG-21",
+    "formula": "F2OCF2O–CF2H",
+    "ar4": null,
+    "ar5": 3890,
+    "ar6": null
+  },
+  {
+    "page": 8,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "HG-30",
+    "formula": "HF2C–(OCF2)3–OCF2H",
+    "ar4": null,
+    "ar5": 7330,
+    "ar6": null
+  },
+  {
+    "page": 8,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "Fluroxene 1,1,2,2-tetrafluoro-1-",
+    "formula": "CF3CH2OCH=CH2",
+    "ar4": null,
+    "ar5": "<1",
+    "ar6": 0.058
+  },
+  {
+    "page": 8,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "(fluoromethoxy)ethane 2-ethoxy-3,3,4,4,5- pentafluorotetrahydro-2,5-",
+    "formula": "CH2FOCF2CF2H",
+    "ar4": null,
+    "ar5": 871,
+    "ar6": null
+  },
+  {
+    "page": 8,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "bis[1,2,2,2-tetrafluoro-1- (trifluoromethyl)ethyl]furan",
+    "formula": "C12H5F19O2",
+    "ar4": null,
+    "ar5": 56,
+    "ar6": 48.7
+  },
+  {
+    "page": 8,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "Difluoro(methoxy)methane",
+    "formula": "CH3OCHF2",
+    "ar4": null,
+    "ar5": 144,
+    "ar6": 136
+  },
+  {
+    "page": 8,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "HG’-01",
+    "formula": "CH3OCF2CF2OCH3",
+    "ar4": null,
+    "ar5": 222,
+    "ar6": 202
+  },
+  {
+    "page": 8,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "HG’-02",
+    "formula": "CH3O(CF2CF2O)2CH3",
+    "ar4": null,
+    "ar5": 236,
+    "ar6": 229
+  },
+  {
+    "page": 8,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "HG’-03",
+    "formula": "CH3O(CF2CF2O)3CH3",
+    "ar4": null,
+    "ar5": 221,
+    "ar6": 219
+  },
+  {
+    "page": 8,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "HFE-329me3 3,3,4,4,5,5,6,6,7,7,7-",
+    "formula": "CF3CFHCF2OCF3",
+    "ar4": null,
+    "ar5": 4550,
+    "ar6": 4390
+  },
+  {
+    "page": 8,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "undecafluoroheptan-1-ol 3,3,4,4,5,5,6,6,7,7,8,8,9,9,9-",
+    "formula": "CF3(CF2)4CH2CH2OH",
+    "ar4": null,
+    "ar5": "<1",
+    "ar6": 0.533
+  },
+  {
+    "page": 8,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "pentadecafluorononan-1-ol 3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,",
+    "formula": "CF3(CF2)6CH2CH2OH",
+    "ar4": null,
+    "ar5": "<1",
+    "ar6": 0.449
+  },
+  {
+    "page": 8,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "11,11-nonadecafluoroundecan-1-ol 2-chloro-1,1,2-trifluoro-1-",
+    "formula": "CF3(CF2)8CH2CH2OH",
+    "ar4": null,
+    "ar5": "<1",
+    "ar6": 0.273
+  },
+  {
+    "page": 8,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "methoxyethane",
+    "formula": "CH3OCF2CHClFCF3OCF(CF3)CF2OCF2OCF",
+    "ar4": null,
+    "ar5": 122,
+    "ar6": 136
+  },
+  {
+    "page": 8,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "HFE-216",
+    "formula": "CF3OCF=CF2",
+    "ar4": null,
+    "ar5": "<1",
+    "ar6": 0.01
+  },
+  {
+    "page": 8,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "Perfluoroethyl formate",
+    "formula": "CF3CF2OCHO",
+    "ar4": null,
+    "ar5": 580,
+    "ar6": 597
+  },
+  {
+    "page": 8,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "2,2,2-trifluoroethyl formate Formic acid;1,1,1,3,3,3-hexafluoro-",
+    "formula": "CF3CH2OCHO",
+    "ar4": null,
+    "ar5": 33,
+    "ar6": 54.8
+  },
+  {
+    "page": 8,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "propan-2-ol",
+    "formula": "(CF3)2CHOCHO",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 269
+  },
+  {
+    "page": 8,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "Ethenyl 2,2,2-trifluoroacetate",
+    "formula": "CF3COOCH=CH2",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 0.008
+  },
+  {
+    "page": 8,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "Ethyl 2,2,2-trifluoroacetate",
+    "formula": "CF3COOCH2CH3",
+    "ar4": null,
+    "ar5": 1,
+    "ar6": 1.58
+  },
+  {
+    "page": 8,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "Prop-2-enyl-2,2,2-trifluoroacetate",
+    "formula": "CF3COOCH2CH=CH2",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 0.007
+  },
+  {
+    "page": 8,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "Methyl 2,2,2-trifluoroacetate",
+    "formula": "CF3COOCH3",
+    "ar4": null,
+    "ar5": 52,
+    "ar6": 82.3
+  },
+  {
+    "page": 8,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "2,2,3,3,4,4,4-heptafluorobutan-1-ol 1,1,2-trifluoro-2-(trifluoromethoxy)-",
+    "formula": "CF3CF2CF2CH2OH",
+    "ar4": null,
+    "ar5": 34,
+    "ar6": 36.5
+  },
+  {
+    "page": 8,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "ethane 1-ethoxy-1,1,2,3,3,3-",
+    "formula": "CHF2CHFOCF3",
+    "ar4": null,
+    "ar5": 1240,
+    "ar6": 1260
+  },
+  {
+    "page": 8,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "hexafluoropropane",
+    "formula": "CF3CHFCF2OCH2CH3",
+    "ar4": null,
+    "ar5": 23,
+    "ar6": 26.4
+  },
+  {
+    "page": 9,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "tetrafluoroethoxy)propane",
+    "formula": "CF3CF2CF2OCHFCF3",
+    "ar4": null,
+    "ar5": 6490,
+    "ar6": 6630
+  },
+  {
+    "page": 9,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "2,2,3,3-tetrafluoropropan-1-ol",
+    "formula": "CHF2CF2CH2OH",
+    "ar4": null,
+    "ar5": 13,
+    "ar6": 14.4
+  },
+  {
+    "page": 9,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "2,2,3,4,4,4-hexafluorobutan-1-ol 1,1,2,2-tetrafluoro-3-",
+    "formula": "CF3CHFCF2CH2OH",
+    "ar4": null,
+    "ar5": 17,
+    "ar6": 30.5
+  },
+  {
+    "page": 9,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "methoxypropane 1,1,1,2,2,4,5,5,5-nonafluoro-4-",
+    "formula": "CHF2CF2CH2OCH3",
+    "ar4": null,
+    "ar5": "<1",
+    "ar6": 1.68
+  },
+  {
+    "page": 9,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "(trifluoromethyl)pentan-3-one 1-ethoxy-1,1,2,2,3,3,3-",
+    "formula": "CF3CF2COCF(CF3)2",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 0.114
+  },
+  {
+    "page": 9,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "heptafluoropropane",
+    "formula": "CF3CF2CF2OCH2CH3",
+    "ar4": null,
+    "ar5": 61,
+    "ar6": null
+  },
+  {
+    "page": 9,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "Fluoro(methoxy)methane",
+    "formula": "CH3OCH2F",
+    "ar4": null,
+    "ar5": 13,
+    "ar6": null
+  },
+  {
+    "page": 9,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "Fluoro(fluoromethoxy)methane",
+    "formula": "CH2FOCH2F",
+    "ar4": null,
+    "ar5": 130,
+    "ar6": null
+  },
+  {
+    "page": 9,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "Difluoro(fluoromethoxy)methane",
+    "formula": "CH2FOCHF2",
+    "ar4": null,
+    "ar5": 617,
+    "ar6": null
+  },
+  {
+    "page": 9,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "Trifluoro(fluoromethoxy)methane",
+    "formula": "CH2FOCF3",
+    "ar4": null,
+    "ar5": 751,
+    "ar6": null
+  },
+  {
+    "page": 9,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "Trifluoromethyl formate",
+    "formula": "HCOOCF3",
+    "ar4": null,
+    "ar5": 588,
+    "ar6": null
+  },
+  {
+    "page": 9,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "Perfluoropropyl formate",
+    "formula": "HCOOCF2CF2CF3",
+    "ar4": null,
+    "ar5": 376,
+    "ar6": null
+  },
+  {
+    "page": 9,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "Perfluorobutyl formate",
+    "formula": "HCOOCF2CF2CF2CF3",
+    "ar4": null,
+    "ar5": 392,
+    "ar6": null
+  },
+  {
+    "page": 9,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "3,3,3-trifluoropropyl formate",
+    "formula": "HCOOCH2CH2CF3",
+    "ar4": null,
+    "ar5": 17,
+    "ar6": null
+  },
+  {
+    "page": 9,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "1,2,2,2-tetrafluoroethyl formate 1,1,1,3,3,3-hexafluoropropan-2-yl",
+    "formula": "HCOOCHFCF3",
+    "ar4": null,
+    "ar5": 470,
+    "ar6": null
+  },
+  {
+    "page": 9,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "formate",
+    "formula": "HCOOCH(CF3)2",
+    "ar4": null,
+    "ar5": 333,
+    "ar6": null
+  },
+  {
+    "page": 9,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "Perfluorobutyl acetate",
+    "formula": "CH3COOCF2CF2CF2CF3",
+    "ar4": null,
+    "ar5": 2,
+    "ar6": null
+  },
+  {
+    "page": 9,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "Perfluoropropyl acetate",
+    "formula": "CH3COOCF2CF2CF3",
+    "ar4": null,
+    "ar5": 2,
+    "ar6": null
+  },
+  {
+    "page": 9,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "Perfluoroethyl acetate",
+    "formula": "CH3COOCF2CF3",
+    "ar4": null,
+    "ar5": 2,
+    "ar6": null
+  },
+  {
+    "page": 9,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "Trifluoromethyl acetate",
+    "formula": "CH3COOCF3",
+    "ar4": null,
+    "ar5": 2,
+    "ar6": null
+  },
+  {
+    "page": 9,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "Methyl carbonofluoridate",
+    "formula": "FCOOCH3",
+    "ar4": null,
+    "ar5": 95,
+    "ar6": null
+  },
+  {
+    "page": 9,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "1,1-difluoroethyl carbonofluoridate 1,1-difluoroethyl 2,2,2-",
+    "formula": "FCOOCF2CH3",
+    "ar4": null,
+    "ar5": 27,
+    "ar6": null
+  },
+  {
+    "page": 9,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "trifluoroacetate 2,2,2-trifluoroethyl 2,2,2-",
+    "formula": "CF3COOCF2CH3",
+    "ar4": null,
+    "ar5": 31,
+    "ar6": null
+  },
+  {
+    "page": 9,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "trifluoroacetate",
+    "formula": "CF3COOCH2CF3",
+    "ar4": null,
+    "ar5": 7,
+    "ar6": null
+  },
+  {
+    "page": 9,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "Methyl 2,2-difluoroacetate",
+    "formula": "HCF2COOCH3",
+    "ar4": null,
+    "ar5": 3,
+    "ar6": null
+  },
+  {
+    "page": 9,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "Difluoromethyl 2,2,2-trifluoroacetate",
+    "formula": "CF3COOCHF2",
+    "ar4": null,
+    "ar5": 27,
+    "ar6": null
+  },
+  {
+    "page": 9,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "Perfluoro-2-methyl-3-pentanone 1,1’-Oxybis[2-(difluoromethoxy)-",
+    "formula": "CF3CF2C(O)CF(CF3)2",
+    "ar4": null,
+    "ar5": "<1",
+    "ar6": null
+  },
+  {
+    "page": 9,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "1,1,2,2-tetrafluoroethane 1,1,3,3,4,4,6,6,7,7,9,9,10,10,12,12-",
+    "formula": "HCF2O(CF2CF2O)2CF2H",
+    "ar4": null,
+    "ar5": 4920,
+    "ar6": null
+  },
+  {
+    "page": 9,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "hexa-decafluoro-2,5,8,11- Tetraoxadodecane 1,1,3,3,4,4,6,6,7,7,9,9,10,10,12,12,",
+    "formula": "HCF2O(CF2CF2O)3CF2H",
+    "ar4": null,
+    "ar5": 4490,
+    "ar6": null
+  },
+  {
+    "page": 9,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "13,13,15,15-eicosafluoro- 2,5,8,11,14-pentaoxapentadecane",
+    "formula": "HCF2O(CF2CF2O)4CF2H",
+    "ar4": null,
+    "ar5": 3630,
+    "ar6": null
+  },
+  {
+    "page": 9,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "3,3,3-trifluoropropanal",
+    "formula": "CF3CH2CHO",
+    "ar4": null,
+    "ar5": "<1",
+    "ar6": 0.025
+  },
+  {
+    "page": 9,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "2-fluoroethanol",
+    "formula": "CH2FCH2OH",
+    "ar4": null,
+    "ar5": "<1",
+    "ar6": 0.53
+  },
+  {
+    "page": 9,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "2,2-difluoroethanol",
+    "formula": "CHF2CH2OH",
+    "ar4": null,
+    "ar5": 3,
+    "ar6": 6.18
+  },
+  {
+    "page": 10,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "HG-04",
+    "formula": "CHF2O(CF2CF2O)4CHF2",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 4380
+  },
+  {
+    "page": 10,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "Methyl-perfluoro-heptene-ethers",
+    "formula": "CH3OC7F13",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 15.1
+  },
+  {
+    "page": 10,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "1,1,1-trifluoro-propan-2-one",
+    "formula": "CF3COCH3",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 0.09
+  },
+  {
+    "page": 10,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "1,1,1-trifluoro-butan-2-one",
+    "formula": "CF3COCH2CH3",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 0.095
+  },
+  {
+    "page": 10,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "1-chloro-2-ethen-oxyethane",
+    "formula": "ClCH2CH2OCH=CH2",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 0
+  },
+  {
+    "page": 10,
+    "category": "Halogenated Alcohols, Ethers, Furans, Aldehydes and Ketones",
+    "name": "Octafluoro-oxolane",
+    "formula": "c-C4F8O",
+    "ar4": null,
+    "ar5": null,
+    "ar6": 13900
+  }
+]

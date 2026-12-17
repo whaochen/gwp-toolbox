@@ -1,0 +1,11 @@
+claim_id,section,original_text_summary,source_id_and_locator,verification_result,revised_text_summary,reason
+CLM-01,1. GWP 定義,原寫環境部（原環保署）發布《氣候變遷專有名詞手冊》,C-CCA-GLOSSARY p.1 (封面) & p.14; C-TW-CCRA 第3條第6款,revised,改為出版當時機關「行政院環境保護署」（現環境部氣候變遷署），並並列《氣候變遷因應法》第3條第6款「單一質量單位」定義,不得將後來改制機關寫成 112年3月出版時之發布機關；補齊法律條文定義
+CLM-02,1. CGTP 定義,原寫「僅適用於壽命小於 20 年之短壽命氣候強迫因子」,C-IPCC-AR6-WGI-SM p.15; C-IPCC-AR6-WGI-ERRATA p.3 Table 7.15,revised,改為說明 CGTP 用於短壽命氣候強迫因子排放率變動，並註明「壽命 < 20 年」係 IPCC Table 7.15 表格收錄範圍,避免將特定表格之收錄範圍誤寫為普遍科學定義限制
+CLM-03,1. 巴黎協定與 3% 折現率,原寫巴黎協定預設 GWP100 且 3% 折現率下近似損害,C-IPCC-AR6-WGIII-AII p.10 (p.1830 Sec. A.II.8),revised,明確區分「採用 GWP100 時間尺度」與「18/CMA.1 ETF 規定採 AR5 版本」；註明 3% 折現率屬特定經濟評估假設非唯一政策理由,避免把最新科學版次等同強制法規版次，並附原文條件
+CLM-04,2. 甲烷 6Cb1 與 6D 例外,原寫「兩項明確例外規則：6Cb1 採 27.0、6D 採 29.8」,C-IPCC-AR6-WGIII-AII p.13 (p.1833 Sec. A.II.9.2),revised,明確限定為 IPCC AR6 WGIII 使用 EDGAR 全球排放資料集之處理慣例，不可直接推廣至企業組織盤查或所有其他廢棄物,P0-06：原文明確指向 EDGAR 資料集假設，不得跨制度誤用
+CLM-05,2. 環境部甲烷 28/30 適用與化石燃料表筆數,原寫化石燃料表共 289 筆（固定燃燒 70 筆）,C-MOENV-TEMPLATE 化石燃料表(參考) A2:E292; C-MOENV-NEWS-CH4,revised,修正為實測真值 291 筆（固定燃燒 72、移動燃燒 72、製程 72、逸散 72、外購蒸汽 2、外購電力 1）；註記新聞稿單篇 Record_ID 待補,P1-10：先前腳本漏計 R2/R3 兩列，經獨立測試 T08 實測校正
+CLM-06,2. 氣候變遷因應法溫室氣體範圍與停用計0,原寫非氣候法定義之七大類溫室氣體以 0 計,C-TW-CCRA 第3條第1款; C-MOENV-TEMPLATE 代碼表(參考) AN/AO 欄,revised,完整引用第3條第1款（含「及其他經中央主管機關公告者」）；明確區隔法定清冊排除不等於科學 GWP 為 0，且 190239 未辨識冷媒不可計 0,P0-04：避免以「七大類」簡化法律定義及混淆法規排除與科學數值
+CLM-07,3. AR6 WGI vs WGIII 差異,僅解釋 SF6 壽命差異，未說明 c-C4F8 (10,200 vs 13,902),C-IPCC-AR6-WGI-SM p.21; C-IPCC-AR6-WGIII-AII p.11 (p.1831 Table 9),revised,補充 c-C4F8：WGI SM (3200 yr, 10,200) vs WGIII Table 9 (3000 yr, 13,902)，並誠實標註兩表差異原因原文未明示,任務書第 5 節：不可僅以四捨五入解釋差異，未解原因誠實標註
+CLM-08,3. AR6 Errata 下修幅度,原寫「全表約下修 3.5%～6.3%」,C-IPCC-AR6-WGI-ERRATA p.3 & p.5–14,revised,改為精確描述：多數長壽命/鹵化氣體下修 3.3%–3.9%，N2O 約 -2.2%，CH4 約 -5.7%–-6.3%，部分 HFOs 有更大參數修正，3 筆疑似異常已隔離,任務書第 5 節：避免以 3.5%–6.3% 過度概括全表
+CLM-09,4. 臺灣環境部 113 公告中英文引用範本,原範本僅寫註1石化甲烷30，與114年度起燃燒源採28未銜接,C-MOENV-113 附表四; C-MOENV-TEMPLATE; C-MOENV-NEWS-CH4,revised,同步說明 113/2/5 公告附表四與 114 年度起資訊平台甲烷修正（製程/逸散 30、固定/移動燃燒 28）之適用期間與情境,P0-05：消除引用範本與指南內容之前後矛盾
+CLM-10,4. 單一氣體抽屜中英文引用句,原引用句可能將 Errata 異常值或停用直接輸出成數字,gwp_master.json (calculation_eligible & availability_status),revised,針對 Errata 異常明確輸出 NEEDS_MANUAL_CHECK 警示，針對衍生值加註 [derived]/衍生計算值，針對停用/待辨識明確標示語意,P0-03 & 任務書第 5 節：防止未隔離異常或非數字狀態誤作正式引用值

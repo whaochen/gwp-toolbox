@@ -1,0 +1,7 @@
+# 原始大型 PDF/ODS 與高解析度中間截圖（保留於本機供重現驗證，不推入靜態部署）
+refs/
+data/audit/errata_pages/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

@@ -1,0 +1,92 @@
+[
+  {
+    "citation_id": "C-CCA-GLOSSARY",
+    "title": "氣候變遷專有名詞手冊",
+    "publisher": "行政院環境保護署（現環境部氣候變遷署）",
+    "version_date": "中華民國 112 年 3 月（2023-03）",
+    "locator": "PDF 第 14 頁（印刷頁 12）Global warming potential (GWP) 溫暖化潛勢；PDF 第 7 頁（印刷頁 5）二氧化碳當量",
+    "official_url": "https://service.cca.gov.tw/File/Get/cca/zh-tw/jOcI8bQFGSbDXdc",
+    "local_file": "氣候變遷專有名詞手冊.pdf",
+    "verification_status": "verified"
+  },
+  {
+    "citation_id": "C-MOENV-113",
+    "title": "113年2月5日公告溫室氣體排放係數（環部授氣字第1139101231號）",
+    "publisher": "環境部",
+    "version_date": "中華民國 113 年 2 月 5 日（2024-02-05）",
+    "locator": "工作表「附表四」（共 75 列，含 R71–R74 註 1～註 4）",
+    "official_url": "https://ghgregistry.moenv.gov.tw/epa_ghg/Downloads/FileDownloads.aspx?Type_ID=6",
+    "local_file": "113年2月5日公告溫室氣體排放係數.ods",
+    "verification_status": "verified"
+  },
+  {
+    "citation_id": "C-MOENV-CODES",
+    "title": "溫室氣體盤查作業相關代碼檔V2",
+    "publisher": "環境部氣候變遷署",
+    "version_date": "V2（2026-02-24 下載版）",
+    "locator": "工作表「代碼表」之「附表十 GWP 對照」",
+    "official_url": "https://ghgregistry.moenv.gov.tw/epa_ghg/Downloads/FileDownloads.aspx?Type_ID=6",
+    "local_file": "溫室氣體盤查作業相關代碼檔V2.ods",
+    "verification_status": "verified"
+  },
+  {
+    "citation_id": "C-MOENV-NEWS-CH4",
+    "title": "環境部新聞稿：修正事業溫室氣體排放量資訊平台之甲烷及石化甲烷溫暖化潛勢（GWP）適用情形",
+    "publisher": "環境部氣候變遷署（事業溫室氣體排放量資訊平台）",
+    "version_date": "114 年度盤查資料起適用",
+    "locator": "事業溫室氣體排放量資訊平台最新消息（規定化石燃料製程／逸散採石化甲烷 30，燃料燃燒含固定及移動源採甲烷 28）",
+    "official_url": "https://ghgregistry.moenv.gov.tw/epa_ghg/News/NewsList.aspx?Type_ID=1",
+    "local_file": "溫室氣體排放量清冊表單(範例)_服務業V3.ods",
+    "verification_status": "verified"
+  },
+  {
+    "citation_id": "C-MOENV-TEMPLATE",
+    "title": "溫室氣體排放量清冊表單(範例)_服務業V3",
+    "publisher": "環境部氣候變遷署",
+    "version_date": "V3（2026-02-24 下載版）",
+    "locator": "工作表「代碼表(參考)」AL–AO 欄（AN 溫暖化潛勢、AO 備註說明）及「化石燃料表(參考)」A–E 欄（D 欄原燃物料代碼+排放型式 → E 欄 CH4 GWP 28/30）",
+    "official_url": "https://ghgregistry.moenv.gov.tw/epa_ghg/Downloads/FileDownloads.aspx?Type_ID=2",
+    "local_file": "溫室氣體排放量清冊表單(範例)_服務業V3.ods",
+    "verification_status": "verified"
+  },
+  {
+    "citation_id": "C-GHGP-2024",
+    "title": "Global Warming Potential Values (Version 2.0)",
+    "publisher": "GHG Protocol (WRI & WBCSD)",
+    "version_date": "August 7, 2024",
+    "locator": "Page 1 (Methane GWP guidance) & Full Table (AR4 / AR5 / AR6 Table 7.15 & 7.SM.6)",
+    "official_url": "https://ghgprotocol.org/sites/default/files/2024-08/Global-Warming-Potential-Values%20%28August%202024%29.pdf",
+    "local_file": "GWP值-2024年8月.pdf",
+    "verification_status": "verified"
+  },
+  {
+    "citation_id": "C-IPCC-AR6-WGI-SM",
+    "title": "IPCC AR6 WGI Chapter 7 Supplementary Material (The Earth's Energy Budget, Climate Feedbacks, and Climate Sensitivity)",
+    "publisher": "Intergovernmental Panel on Climate Change (IPCC)",
+    "version_date": "2021",
+    "locator": "Section 7.SM.1.1 (p.3–4), Section 7.SM.5.1–5.8 (p.15), Table 7.SM.7 (p.16–27, footnote 1 on p.16)",
+    "official_url": "https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_Chapter07_SM.pdf",
+    "local_file": "IPCC_AR6_WGI_Chapter07_SM(GWP 16頁).pdf",
+    "verification_status": "verified"
+  },
+  {
+    "citation_id": "C-IPCC-AR6-WGI-ERRATA",
+    "title": "AR6 Climate Change 2021: The Physical Science Basis — Errata (Version 7)",
+    "publisher": "Intergovernmental Panel on Climate Change (IPCC)",
+    "version_date": "October 7, 2025 (Version 7)",
+    "locator": "p.3 (Ch.7 p.1012 & Table 7.15), p.4 (Ch.7 SM p.3 & p.15), p.5–14 (Table 7.SM.7 full revised table)",
+    "official_url": "https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_Errata.pdf",
+    "local_file": "IPCC_AR6_WGI_Errata.pdf",
+    "verification_status": "verified"
+  },
+  {
+    "citation_id": "C-IPCC-AR6-WGIII-AII",
+    "title": "AR6 Climate Change 2022: Mitigation of Climate Change — Annex II: Definitions, Units and Conventions",
+    "publisher": "Intergovernmental Panel on Climate Change (IPCC)",
+    "version_date": "2022",
+    "locator": "p.1 (p.1821 citation), p.10 (p.1830 Sec. A.II.8), p.11 (p.1831 Table 9 & fn. 6), p.13–16 (p.1833–1836 Sec. A.II.9.2, Table 11 & Table 12)",
+    "official_url": "https://doi.org/10.1017/9781009157926.021",
+    "local_file": "IPCC_AR6_WGIII_Annex-II(第11頁).pdf",
+    "verification_status": "verified"
+  }
+]

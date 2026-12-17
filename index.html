@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GWP 跨版本對照查詢與引用指南系統 | 晧脈元素庫 · F 氟</title>
+  <meta name="description" content="IPCC AR4 / AR5 / 環境部 113 公告 / AR6（WGI 原版、WGIII Table 9、2025 Errata v7）GWP 跨版本對照查詢、55 種混合冷媒加權重算與官方引用指南系統。" />
+  <link rel="stylesheet" href="./src/styles.css" />
+  <script src="https://hao-element-matrix.pages.dev/badge.js" defer></script>
+</head>
+<body>
+  <!-- 預留晧脈元素庫雙層 Banner / 3D 回航徽章插槽 -->
+  <div id="homai-banner-slot" data-slot="homai-header"></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="brand-badge">GWP</div>
+        <div>
+          <h1 class="brand-title">IPCC AR4 / AR5 / 環境部 113 公告 / AR6（3 版本）GWP 對照查詢與引用指南</h1>
+          <p class="brand-sub">零捏造・逐句溯源（Strict Provenance）・所有數值與條文皆對應官方原文與本地稽核檔</p>
+        </div>
+      </div>
+
+      <div class="nav-controls">
+        <hao-element-badge symbol="F" theme="auto" compact="false"></hao-element-badge>
+        <nav class="tab-group" aria-label="主分頁切換">
+          <button class="tab-btn active" data-tab="query" id="tab-btn-query">GWP 跨版本對照查詢系統</button>
+          <button class="tab-btn" data-tab="guide" id="tab-btn-guide">指南與版本依據</button>
+        </nav>
+        <button class="icon-btn" id="theme-toggle" title="切換深色／淺色模式">🌙 深色</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-container">
+    <!-- ==================== 分頁 2：GWP 跨版本對照查詢系統 ==================== -->
+    <section id="panel-query" class="tab-panel active">
+      <div class="stats-bar" id="stats-bar">
+        <div class="stat-card"><div class="stat-label">資料庫收錄項目數</div><div class="stat-val" id="stat-total">—</div><div style="font-size:11px; color:var(--text-subtle);" id="stat-breakdown">—</div></div>
+        <div class="stat-card"><div class="stat-label">環境部 113 附表四數值</div><div class="stat-val" id="stat-moenv-listed">—</div></div>
+        <div class="stat-card"><div class="stat-label">附表四「&lt;1 定性」</div><div class="stat-val" id="stat-moenv-lt1">—</div></div>
+        <div class="stat-card"><div class="stat-label">非屬附表四・代碼表引 IPCC</div><div class="stat-val" id="stat-moenv-ipcc">—</div></div>
+        <div class="stat-card"><div class="stat-label">混合冷媒（含新型 ASHRAE 34）</div><div class="stat-val" id="stat-moenv-blend">—</div></div>
+        <div class="stat-card"><div class="stat-label">代碼表停用／非氣候法(0)</div><div class="stat-val" id="stat-moenv-disabled">—</div></div>
+        <div class="stat-card"><div class="stat-label">需人工核對異常數</div><div class="stat-val" id="stat-manual" style="color:var(--non-numeric);">—</div></div>
+      </div>
+
+      <!-- 跨版本 / 混合冷媒排放量試算器（任務書第 4.4 節） -->
+      <div class="card" style="padding:16px 20px; margin-bottom:16px;" id="calc-card">
+        <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; margin-bottom:12px;">
+          <strong style="font-size:15px;">🧮 溫室氣體／混合冷媒排放量試算器（支援跨版本與臺灣法定認列切換）</strong>
+          <span style="font-size:12px; color:var(--text-subtle);">嚴格阻擋：負值、NaN、無窮大、110% 異常配方、Errata 需人工核對異常、未辨識冷媒</span>
+        </div>
+        <div class="toolbar-row">
+          <select id="calc-gas" class="select-input" style="flex:1 1 260px;"></select>
+          <select id="calc-version" class="select-input" style="flex:0 1 240px;">
+            <option value="moenv_113">環境部 113 公告 / 臺灣法定認列</option>
+            <option value="ar4">IPCC AR4 (2007) 科學值</option>
+            <option value="ar5">IPCC AR5 (2013) 科學值</option>
+            <option value="ar6_wgi">IPCC AR6 WGI 原版 (2021)</option>
+            <option value="ar6_wgiii_t9">IPCC AR6 WGIII Table 9 (2022)</option>
+            <option value="ar6_errata_2025">IPCC AR6 WGI Errata v7 (2025)</option>
+          </select>
+          <input type="number" id="calc-kg" class="search-input" style="flex:0 1 180px;" placeholder="逸散／排放量 (kg)" step="any" min="0" value="1" />
+          <button class="btn-primary" id="calc-run-btn">計算排放量</button>
+        </div>
+        <div id="calc-result" style="margin-top:12px; font-size:13.5px;"></div>
+      </div>
+
+      <div class="toolbar">
+        <div class="toolbar-row">
+          <input type="text" id="search-input" class="search-input" placeholder="搜尋中文名、英文縮寫、化學式或冷媒別名（如 HFC-134a、CH2FCF3、六氟化硫、CF4、R-32）..." />
+          <select id="category-select" class="select-input">
+            <option value="all">所有氣體分類</option>
+          </select>
+          <button class="btn-primary" id="export-csv-btn">匯出目前篩選 CSV（含來源 ID）</button>
+        </div>
+        <div class="toolbar-row">
+          <div class="chip-group" id="quick-filters">
+            <button class="chip active" data-filter="all">全部氣體</button>
+            <button class="chip" data-filter="moenv_listed">附表四已列數值</button>
+            <button class="chip" data-filter="moenv_lt1">附表四 &lt;1 定性</button>
+            <button class="chip" data-filter="moenv_cited_ipcc_latest">非屬附表四・代碼表引 IPCC</button>
+            <button class="chip" data-filter="moenv_blend">代碼表混合冷媒</button>
+            <button class="chip" data-filter="moenv_disabled">代碼表停用／非氣候法</button>
+            <button class="chip" data-filter="moenv_not_listed">兩表皆未列</button>
+            <button class="chip" data-filter="errata_changed">Errata 有異動</button>
+            <button class="chip" data-filter="wgiii_t9">AR6 WGIII Table 9</button>
+          </div>
+          <span style="margin-left:auto; font-size:13px; color:var(--text-subtle);" id="result-count">顯示 0 筆</span>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table class="matrix-table">
+          <thead>
+            <tr>
+              <th>氣體名稱 / 化學式 / 分類</th>
+              <th>AR4 (2007)</th>
+              <th>AR5 (2013)</th>
+              <th class="col-moenv">環境部 113 公告 / 代碼表</th>
+              <th>AR6-WGI 原版 (2021)</th>
+              <th>AR6-WGIII Table 9 (2022)</th>
+              <th>AR6-WGI 更正版 (2025 Errata)</th>
+              <th>差異 / 狀態</th>
+            </tr>
+          </thead>
+          <tbody id="matrix-tbody">
+            <tr><td colspan="8" style="text-align:center; padding:32px;">資料載入中...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ==================== 分頁 1：指南與版本依據 ==================== -->
+    <section id="panel-guide" class="tab-panel">
+      <div class="guide-layout">
+        <aside class="guide-toc">
+          <h4>章節目錄</h4>
+          <a href="#sec-def">1. GWP 正確定義與相關名詞</a>
+          <a href="#sec-practice">2. 盤查指引與實務判定補充</a>
+          <a href="#sec-diff">3. 版本異動說明（重點核心）</a>
+          <a href="#sec-templates">4. 正式引用寫法範本（一鍵複製）</a>
+          <a href="#sec-sources">5. 官方權威來源連結總表</a>
+        </aside>
+
+        <div class="guide-content">
+          <!-- 1. 定義 -->
+          <article class="card" id="sec-def">
+            <h2><span class="section-num">1</span>GWP 正確定義與相關名詞</h2>
+            <p>
+              依據<strong>行政院環境保護署</strong>（現環境部氣候變遷署）於中華民國 112 年 3 月出版之《氣候變遷專有名詞手冊》PDF 第 14 頁（印刷頁 12）
+              <button class="cite-tag" data-cite="C-CCA-GLOSSARY">[C-CCA-GLOSSARY]</button>，
+              <strong>溫暖化潛勢（Global Warming Potential, GWP）</strong>之原文定義為：
+            </p>
+            <div class="quote-box">
+              「指單一當量單位之溫室氣體，在特定時間範圍內所累積之輻射驅動力，並將其與二氧化碳為基準進行比較之衡量指標。」
+              <button class="cite-tag" data-cite="C-CCA-GLOSSARY">[C-CCA-GLOSSARY p.14 / 印刷 p.12]</button>
+            </div>
+            <p>
+              另依現行《氣候變遷因應法》第 3 條第 6 款 <button class="cite-tag" data-cite="C-TW-CCRA">[C-TW-CCRA]</button>，法律條文定義為：「指單一<strong>質量單位</strong>之溫室氣體，在特定時間範圍內所累積之輻射驅動力，並將其與二氧化碳為基準進行比較之衡量指標。」（科學定義上係以單位質量脈衝排放於指定時間積分之累積輻射強迫，除以等質量 CO<sub>2</sub> 之累積輻射強迫）。
+            </p>
+            <p>
+              <strong>二氧化碳當量（Carbon dioxide equivalent, CO<sub>2</sub>e）</strong>定義：
+              「各類溫室氣體相對於二氧化碳之輻射衝擊單位，係使用特定溫室氣體之質量乘以其全球暖化潛勢計算而得。」
+              <button class="cite-tag" data-cite="C-CCA-GLOSSARY">[C-CCA-GLOSSARY p.7 / 印刷 p.5]</button>
+            </p>
+
+            <h3>GWP-20 / GWP-100 / GWP-500 與 GTP / CGTP 概念差異</h3>
+            <p>
+              依據 IPCC AR6 WGI Chapter 7 Supplementary Material Section 7.SM.5.1–5.8（p.15）
+              <button class="cite-tag" data-cite="C-IPCC-AR6-WGI-SM">[C-IPCC-AR6-WGI-SM]</button>：
+            </p>
+            <ul>
+              <li><strong>GWP（Global Warming Potential，時間尺度 20 / 100 / 500 年）</strong>：衡量單位質量氣體脈衝排放後，在特定時間積分區間內之<strong>累積輻射強迫（AGWP）</strong>與等量 CO<sub>2</sub> 之比值。短壽命氣體（如 CH<sub>4</sub> 壽命 11.8 年）在 GWP-20 數值極高，而在 GWP-100 與 GWP-500 逐次下降；極長壽命氣體（如 PFC-14 壽命 50,000 年）則隨時間尺度拉長而上升。</li>
+              <li><strong>GTP（Global Temperature-change Potential，50 / 100 年）</strong>：衡量排放後在<strong>特定單一時間點</strong>所造成之全球平均地表溫度變化（AGTP）比值，屬於端點溫度指標（end-point metric），而非累積輻射能量指標。</li>
+              <li><strong>CGTP（Combined GTP，50 / 100 年）</strong>：單位為「年（yr）」，用於將短壽命氣候強迫因子（SLCFs）之<strong>持續排放率變動</strong>（emission rate change）換算為等效之 CO<sub>2</sub> 累積排放量。（註：IPCC AR6 WGI Table 7.15 表格僅列示壽命小於 20 年物種之 CGTP 數值，此為該表收錄範圍）。</li>
+            </ul>
+
+            <div class="callout callout-info">
+              <strong>國際與《巴黎協定》採用 GWP100 之程序依據與條件說明</strong>
+              <button class="cite-tag" data-cite="C-IPCC-AR6-WGIII-AII">[C-IPCC-AR6-WGIII-AII p.10 / 印刷 p.1830]</button><br/>
+              IPCC AR6 WGIII Annex II Section A.II.8 指出：(1) <strong>程序決議</strong>：《巴黎協定》決議 <code>4/CMA.1</code> 與 <code>18/CMA.1</code> 採用 100 年期 GWP100 作為共通彙總指標（惟須區分「採用 GWP100 時間尺度」與「各制度規定採用之 IPCC 報告版次」，例如 18/CMA.1 強化透明度架構 ETF 規定使用 AR5 GWP100，而非自動強制套用最新 AR6 或勘誤值）；(2) <strong>經濟評估近似性</strong>：在特定經濟模型與約 3% 社會折現率假設下，GWP100 可近似 CO<sub>2</sub> 與 CH<sub>4</sub> 之相對邊際氣候損害（屬特定條件下之學術說明，並非唯一政策理由）。
+            </div>
+          </article>
+
+          <!-- 2. 盤查指引與實務判定 -->
+          <article class="card" id="sec-practice">
+            <h2><span class="section-num">2</span>盤查指引與實務判定補充（有依據才寫）</h2>
+
+            <h3>一、甲烷（CH<sub>4</sub>）為何分成多種數值？燃燒源要選哪一個？</h3>
+            <p>
+              依據 GHG Protocol 2024（p.1）<button class="cite-tag" data-cite="C-GHGP-2024">[C-GHGP-2024]</button>
+              與 IPCC AR6 WGIII Annex II Table 9 註腳 6（p.11 / 印刷 p.1831）及 Section A.II.9.2（p.13–16）
+              <button class="cite-tag" data-cite="C-IPCC-AR6-WGIII-AII">[C-IPCC-AR6-WGIII-AII]</button>：
+            </p>
+            <ul>
+              <li><strong>生質／非化石源（CH<sub>4</sub> biogenic / non-fossil）</strong>：AR6 WGI 原版與 WGIII Table 9 為 <strong>27.0</strong>（AR5 為 <strong>28</strong>；Errata v7 為 <strong>25.3</strong>）。</li>
+              <li><strong>化石燃料燃燒源（CH<sub>4</sub> fossil — combustion）</strong>：若盤查採用假設「完全（100%）氧化」之 IPCC Tier 1 CO<sub>2</sub> 排放係數，燃料中碳元素已全數計入 CO<sub>2</sub> 排放量；若對燃燒逸出之 CH<sub>4</sub> 再套用含氧化成 CO<sub>2</sub> 效應的化石高值（29.8），會造成<strong>碳元素重複計算（double counting）</strong>。因此 GHG Protocol 與 IPCC WGIII Table 9 註腳 6 明確規定，化石燃料燃燒源應採用較低值：AR6 為 <strong>27.0</strong>（AR5 原則對應 <strong>28</strong>）。</li>
+              <li><strong>非燃燒之化石逸散／製程源（CH<sub>4</sub> fossil — fugitive &amp; process）</strong>：如煤礦開採、油氣開採與輸配逸散、石化製程逸散，因未計入完全氧化 CO<sub>2</sub> 係數，CH<sub>4</sub> 在大氣氧化後會新增額外化石源 CO<sub>2</sub>，故採較高值：AR6 為 <strong>29.8</strong>（AR5 為 <strong>30</strong>；Errata v7 為 <strong>28.1</strong>）。</li>
+              <li><strong>IPCC WGIII Annex II p.13（Sec. A.II.9.2）EDGAR 全球排放資料集之兩項特定處理（不可直接誤作通用組織盤查規則）</strong> <button class="cite-tag" data-cite="C-IPCC-AR6-WGIII-AII">[C-IPCC-AR6-WGIII-AII]</button>：
+                <ul>
+                  <li>該段原文係說明 <strong>EDGAR 全球排放資料集</strong>於 AR6 WGIII 分析中的分類假設：<code>6Cb1</code>（未受控都市固體廢棄物燃燒）因推估化石比例不大，於 EDGAR 採低值 <strong>27</strong>；<code>6D</code>（其他廢棄物）因 EDGAR 未估計對應 CO<sub>2</sub> 且處理型態不明，於 EDGAR 採高值 <strong>29.8</strong>。</li>
+                  <li><strong>適用邊界警示</strong>：上述僅屬 EDGAR 全球資料集之處理慣例，不得直接推廣至所有企業組織盤查、廢水、廢棄物或產品碳足跡；實務上不得僅因類別名為「其他廢棄物」就一律套用化石甲烷高值，須依實際碳源（生質或化石）與 CO<sub>2</sub> 是否已核算判斷。</li>
+                </ul>
+              </li>
+            </ul>
+
+            <h3>二、臺灣環境部（MOENV）113 年公告、新聞稿修正與清冊表單 ODS 規則</h3>
+            <p>
+              依據環境部《113年2月5日公告溫室氣體排放係數》（環部授氣字第1139101231號）工作表「附表四」註 1～註 4
+              <button class="cite-tag" data-cite="C-MOENV-113">[C-MOENV-113]</button>：
+            </p>
+            <ul>
+              <li><strong>註 1（石化甲烷 30）</strong>：「適用於化石燃料所排放之甲烷。」</li>
+              <li><strong>註 2（<code>&lt;1</code> 定性）</strong>：「『&lt;1』表僅需定性。」（本公告共 16 種短壽命 HFOs / PFCs 標示為 <code>&lt;1</code>，不強制量化，僅需定性揭露）。</li>
+              <li><strong>註 3（未列氣體遞補原則）</strong>：「本表未列之溫室氣體得引用 IPCC 最新版次評估報告之 GWP。」</li>
+              <li><strong>註 4（法定來源）</strong>：「資料來源為 IPCC AR5 (2013) WGI Chapter 8, Table 8.A.1。」</li>
+            </ul>
+
+            <div class="callout callout-info">
+              <strong>環境部正式新聞稿修正：甲烷（28）與石化甲烷（30）之資訊平台適用情形</strong>
+              <button class="cite-tag" data-cite="C-MOENV-NEWS-CH4">[C-MOENV-NEWS-CH4]</button>
+              <button class="cite-tag" data-cite="C-MOENV-TEMPLATE">[C-MOENV-TEMPLATE]</button><br/>
+              環境部已於事業溫室氣體排放量資訊平台發布新聞稿《<strong>修正事業溫室氣體排放量資訊平台之甲烷及石化甲烷溫暖化潛勢（下稱GWP）適用情形</strong>》，配合 IPCC 規範明確區分適用情境，並自 <strong>114 年度盤查資料起</strong>修正平台系統自動帶入邏輯：
+              <ul style="margin:8px 0 6px 0;">
+                <li><strong>採「石化甲烷」（GWP = 30）</strong>：原（燃）物料屬化石燃料，且排放型式為<strong>「製程排放源」</strong>（碳來源屬化石碳，如碳化鈣、乙烯製造等）或<strong>「逸散排放源」</strong>（如石油與天然氣系統、煤礦開採等）。</li>
+                <li><strong>採「甲烷」（GWP = 28）</strong>：其餘所有排放來源，包含<strong>燃料燃燒</strong>（<strong>固定燃燒源</strong>與<strong>移動燃燒源</strong>），以避免與燃燒 CO<sub>2</sub> 係數重複計算。</li>
+              </ul>
+              此規則已直接實作於環境部提供之《溫室氣體排放量清冊表單(範例)_服務業V3.ods》工作表 <code>化石燃料表(參考)</code>（以 <strong>D 欄「原燃物料代碼+排放型式」</strong> 對應 <strong>E 欄「GWP」</strong>，共 291 筆官方指定對照）：
+            </div>
+
+            <table class="info-table">
+              <thead>
+                <tr>
+                  <th>清冊表單工作表「化石燃料表(參考)」排放型式</th>
+                  <th>D 欄範例（原燃物料代碼+排放型式）</th>
+                  <th>E 欄指定 CH<sub>4</sub> GWP</th>
+                  <th>表單收錄筆數</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>固定燃燒</strong></td>
+                  <td><code>050001固定燃燒</code>（原油）、<code>050002固定燃燒</code>（天然氣）</td>
+                  <td><strong>28</strong>（一般甲烷）</td>
+                  <td>72 筆</td>
+                </tr>
+                <tr>
+                  <td><strong>移動燃燒</strong></td>
+                  <td><code>170001移動燃燒</code>（車用汽油）、<code>170006移動燃燒</code>（柴油）</td>
+                  <td><strong>28</strong>（一般甲烷）</td>
+                  <td>72 筆</td>
+                </tr>
+                <tr>
+                  <td><strong>外購蒸汽 / 外購電力</strong></td>
+                  <td><code>350009外購蒸汽</code>、<code>350099外購電力</code></td>
+                  <td><strong>28</strong>（一般甲烷）</td>
+                  <td>2 筆 / 1 筆</td>
+                </tr>
+                <tr>
+                  <td><strong>製程</strong></td>
+                  <td><code>050001製程</code>（原油）、<code>050002製程</code>（天然氣）</td>
+                  <td><strong>30</strong>（石化甲烷）</td>
+                  <td>72 筆</td>
+                </tr>
+                <tr>
+                  <td><strong>逸散</strong></td>
+                  <td><code>050001逸散</code>（原油）、<code>050002逸散</code>（天然氣）</td>
+                  <td><strong>30</strong>（石化甲烷）</td>
+                  <td>72 筆</td>
+                </tr>
+              </tbody>
+            </table>
+
+            <h4>清冊表單工作表「代碼表(參考)」AN 欄（溫暖化潛勢）與 AO 欄（備註說明）官方註記規則</h4>
+            <p>
+              依據《溫室氣體排放量清冊表單(範例)_服務業V3.ods》工作表 <code>代碼表(參考)</code>（附表九、溫暖化潛勢(GWP)，共 297 筆原燃物料與氣體代碼）
+              <button class="cite-tag" data-cite="C-MOENV-TEMPLATE">[C-MOENV-TEMPLATE]</button>，其 <strong>AN 欄</strong>與 <strong>AO 欄</strong> 包含 4 類關鍵官方註記（均已整合至查詢系統各氣體詳情抽屜）：
+            </p>
+            <ul>
+              <li><strong>「非氣候法定義之溫室氣體以『0』計」（191 筆）</strong>：依現行《氣候變遷因應法》第 3 條第 1 款 <button class="cite-tag" data-cite="C-TW-CCRA">[C-TW-CCRA]</button>，溫室氣體指 CO<sub>2</sub>、CH<sub>4</sub>、N<sub>2</sub>O、HFCs、PFCs、SF<sub>6</sub>、NF<sub>3</sub> <strong>及其他經中央主管機關公告者</strong>。CFCs、HCFC-22 等蒙特婁議定書列管物質於臺灣法定清冊表單 AN 欄標示<strong>「停用」</strong>（混合冷媒中之非氣候法成分以 0 計，保留原質量分率不重新正規化）；<strong>惟此僅屬臺灣法定清冊排除規則，絕不代表該物質科學 GWP 為 0</strong>，進行國際盤查、產品碳足跡或 LCA 時仍須保留其 IPCC 科學 GWP。</li>
+              <li><strong>「非屬本部訂定之溫室氣體排放係數附表四、溫暖化潛勢(GWP)，故引用 IPCC 最新版次評估報告之 GWP」（19 筆）</strong>：如 <code>HFO-1123</code>（AN=0.005）、<code>HFO-1336mzz(E)</code>（AN=17.9）、<code>Heptafluoroisobutyronitrile</code>（AN=2750）等，表單實測採用 <strong>IPCC AR6 WGI 原版 Table 7.SM.7</strong> 數值（落實附表四註 3；引用時須確認官方表單版本，不可未經核對逕自替換為 Errata）。</li>
+              <li><strong>「依公告『溫室氣體排放係數』僅須定性」（17 筆）</strong>：AN 欄標示 <code>&lt;1</code>（僅限臺灣公告定性認列情境，不等於科學 GWP 為 0）。</li>
+              <li><strong>「未能辨識冷媒種類故停用」（1 筆）</strong>：通用代碼 <code>190239</code>（冷媒）於 AN 欄標示<strong>「停用」</strong>，係因無法辨識冷媒種類，<strong>不可自動計為 0</strong>，盤查時必須先辨識實際冷媒種類。</li>
+            </ul>
+          </article>
+
+          <!-- 3. 版本異動說明 -->
+          <article class="card" id="sec-diff">
+            <h2><span class="section-num">3</span>版本異動說明（重點核心：為什麼不同版本數值不一樣？）</h2>
+
+            <table class="info-table">
+              <thead>
+                <tr>
+                  <th style="width:20%;">版本演進階段</th>
+                  <th style="width:44%;">科學與方法學異動核心原因</th>
+                  <th style="width:36%;">代表性氣體數值變化（GWP100）</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>AR4 (2007) → AR5 (2013)</strong><br/><button class="cite-tag" data-cite="C-GHGP-2024">[C-GHGP-2024]</button></td>
+                  <td>更新大氣壽命與輻射效率；<strong>首次將 CH<sub>4</sub> 拆分為非化石（28）與化石（30）</strong>（AR4 未拆分，單一值 25）。環境部 113 年公告附表四即採 AR5 Table 8.A.1。</td>
+                  <td>CH<sub>4</sub>：25 → 28 / 30<br/>N<sub>2</sub>O：298 → 265<br/>HFC-134a：1,430 → 1,300<br/>SF<sub>6</sub>：22,800 → 23,500</td>
+                </tr>
+                <tr>
+                  <td><strong>AR5 (2013) → AR6 WGI 原版 (2021)</strong><br/><button class="cite-tag" data-cite="C-IPCC-AR6-WGI-SM">[C-IPCC-AR6-WGI-SM p.3–4]</button></td>
+                  <td>
+                    (1) 採用 Etminan et al. (2016) / Meinshausen et al. (2020) 修正 SARF（CH<sub>4</sub> 短波輻射強迫約 +25%，納入 CO<sub>2</sub>–N<sub>2</sub>O 吸收帶重疊）；<br/>
+                    (2) 納入<strong>對流層調整（Tropospheric adjustments）</strong>：CO<sub>2</sub> <code>+5%</code>、CH<sub>4</sub> <code>-14%</code>、N<sub>2</sub>O <code>+7%</code>；<br/>
+                    (3) 全面納入非 CO<sub>2</sub> 氣體之<strong>氣候-碳循環回饋</strong> <button class="cite-tag" data-cite="C-IPCC-AR6-WGIII-AII">[C-IPCC-AR6-WGIII-AII p.10]</button>。
+                  </td>
+                  <td>CH<sub>4</sub> non-fossil：28 → 27.0<br/>CH<sub>4</sub> fossil：30 → 29.8<br/>N<sub>2</sub>O：265 → 273<br/>HFC-32：677 → 771<br/>HFC-134a：1,300 → 1,530<br/>SF<sub>6</sub>：23,500 → 24,300</td>
+                </tr>
+                <tr>
+                  <td><strong>AR6 WGI (2021) vs AR6 WGIII Table 9 (2022)</strong><br/><button class="cite-tag" data-cite="C-IPCC-AR6-WGIII-AII">[C-IPCC-AR6-WGIII-AII p.11]</button></td>
+                  <td>
+                    (1) Table 9 保留更多有效位數（多為未四捨五入至三位有效數字之值）；<br/>
+                    (2) <strong>明確列出 CH<sub>4</sub> 三分類</strong>（biogenic 27.0 / fossil-combustion 27.0 / fossil-fugitive &amp; process 29.8）；<br/>
+                    (3) <strong>SF<sub>6</sub> 與 c-C<sub>4</sub>F<sub>8</sub> 實測差異</strong>：
+                    <ul style="margin:4px 0 0 0; padding-left:18px;">
+                      <li><strong>SF<sub>6</sub></strong>：WGI Table 7.SM.7 依 Sec. 2.2.4.3 採壽命 <strong>1,000 年</strong>（得 <strong>24,300</strong>，GHGP 2024 亦同）；WGIII Table 9 記載壽命 <strong>3,200 年</strong>（得 <strong>25,184</strong>）。</li>
+                      <li><strong>c-C<sub>4</sub>F<sub>8</sub>（PFC-C-318）</strong>：WGI Table 7.SM.7 記載壽命 3,200 yr、GWP100 = <strong>10,200</strong>；WGIII Table 9 記載壽命 3,000 yr、GWP100 = <strong>13,902</strong>（差異原因原文未明示，誠實標註待解，不自行臆測）。</li>
+                    </ul>
+                  </td>
+                  <td>HFC-32：771 vs 770<br/>HFC-134a：1,530 vs 1,526<br/>HFC-125：3,740 vs 3,744<br/>NF<sub>3</sub>：17,400 vs 17,423<br/><strong>SF<sub>6</sub>：24,300 vs 25,184</strong><br/><strong>c-C<sub>4</sub>F<sub>8</sub>：10,200 vs 13,902</strong></td>
+                </tr>
+                <tr>
+                  <td><strong>AR6 WGI (2021) → Errata Version 7 (2025/10/07)</strong><br/><button class="cite-tag" data-cite="C-IPCC-AR6-WGI-ERRATA">[C-IPCC-AR6-WGI-ERRATA p.3–14]</button></td>
+                  <td>
+                    計算錯誤勘誤：Section 7.6.1.1 輻射效率由 <code>1.33×10⁻⁵, 3.89×10⁻⁴, 3.19×10⁻³</code> 修正為 <code>1.39×10⁻⁵, 3.74×10⁻⁴, 3.21×10⁻³ W m⁻² ppb⁻¹</code>。因分母 CO<sub>2</sub> 之 AGWP-100 由 <code>0.0895</code> 升至 <code>0.093 pW m⁻² yr kg⁻¹</code>（+3.9%），多數長壽命／鹵化氣體約下修 <strong>3.3%～3.9%</strong>；惟各氣體變動幅度不一，不可一概而論：例如 N<sub>2</sub>O 約 <strong>-2.2%</strong>（273 → 267）、CH<sub>4</sub> 約 <strong>-5.7%～-6.3%</strong>，而部分 HFOs（如 <code>HFO-1234ze(E)</code> 1.37 → 0.332）有更大幅度參數修正。
+                  </td>
+                  <td>CH<sub>4</sub>-fossil：29.8 → 28.1 (-5.7%)<br/>CH<sub>4</sub>-non fossil：27.0 → 25.3 (-6.3%)<br/>CH<sub>4</sub> (7.SM.7 未調整)：27.9 → 26.2<br/>N<sub>2</sub>O：273 → 267 (-2.2%)<br/>HFC-32：771 → 743 (-3.6%)<br/>HFC-134a：1,530 → 1,470 (-3.9%)<br/>PFC-14：7,380 → 7,110 (-3.7%)<br/>SF<sub>6</sub>：24,300 → 23,500 (-3.3%)<br/>NF<sub>3</sub>：17,400 → 16,800 (-3.4%)</td>
+                </tr>
+              </tbody>
+            </table>
+
+            <div class="callout callout-warn">
+              <strong>本系統稽核發現之 IPCC Errata v7 原檔排版異常（3 筆標記 <code>needs_manual_check</code>）</strong>：<br/>
+              經逐頁高解析度檢視 <code>IPCC_AR6_WGI_Errata.pdf</code> p.7 原圖，<code>HFO-1123</code>、<code>HFO-1132a</code>、<code>HFO-1141</code> 三列之 AGWP/GWP 欄位疑似於 IPCC 排版時誤植為正上方三列（<code>HFC-329p</code>、<code>HFC-365mfc</code>、<code>HFC-43-10mee</code>）之數值（2780 / 880 / 1540），惟其同列之 GTP-100 仍為正常值（0.001 / 0.009 / 0.004）。本系統依零捏造原則保留原文數值並於查詢表中明確標示 <code>needs_manual_check</code> 警示，禁止自行推算覆蓋。
+            </div>
+          </article>
+
+          <!-- 4. 正式引用寫法範本 -->
+          <article class="card" id="sec-templates">
+            <h2><span class="section-num">4</span>引用各版本時的「正式寫法」範本（一鍵複製）</h2>
+            <p>以下 6 種情境提供溫室氣體盤查報告書（中文）與國際揭露／學術論文（英文）標準寫法，點擊按鈕即可一鍵複製。</p>
+            <div class="tpl-grid" id="citation-templates-grid"></div>
+          </article>
+
+          <!-- 5. 官方權威來源連結總表 -->
+          <article class="card" id="sec-sources">
+            <h2><span class="section-num">5</span>官方權威來源連結總表（<code>src/data/citations.json</code>）</h2>
+            <div style="overflow-x:auto;">
+              <table class="info-table" id="sources-table">
+                <thead>
+                  <tr>
+                    <th>Citation ID</th>
+                    <th>官方文件名稱</th>
+                    <th>發布機關</th>
+                    <th>版本 / 日期</th>
+                    <th>關鍵定位（Locator）</th>
+                    <th>狀態 / 官方連結</th>
+                  </tr>
+                </thead>
+                <tbody id="sources-tbody"></tbody>
+              </table>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 氣體詳情抽屜 (Drawer) -->
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="drawer" id="gas-drawer" aria-hidden="true">
+    <div class="drawer-header">
+      <div>
+        <h3 id="drawer-title" style="margin:0; font-size:18px;">—</h3>
+        <div id="drawer-sub" style="font-size:13px; color:var(--text-subtle); margin-top:4px;">—</div>
+      </div>
+      <button class="icon-btn" id="drawer-close">✕ 關閉</button>
+    </div>
+    <div class="drawer-body" id="drawer-body"></div>
+  </aside>
+
+  <!-- 來源詳情彈窗 (Citation Modal) -->
+  <div class="modal-backdrop" id="cite-modal">
+    <div class="modal-box">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+        <h3 id="cite-modal-title" style="margin:0; font-size:16px;">來源詳情</h3>
+        <button class="icon-btn" id="cite-modal-close">✕</button>
+      </div>
+      <div id="cite-modal-body" style="font-size:14px;"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast">已複製到剪貼簿</div>
+
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>

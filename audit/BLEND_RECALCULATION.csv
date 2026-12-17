@@ -1,0 +1,331 @@
+﻿blend_id,blend_name,moenv_code,composition_raw,mass_pct_sum,composition_valid,version_or_regime,recalculated_gwp100,official_template_gwp100,diff_vs_official,status,reason
+r507a,R-507A (R507),GG1811 / GG1878,HFC-125/HFC-143a (50.0/50.0),100.0,True,tw_statutory_ar5,3985.0,3985,0.0,derived_ok,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）
+r507a,R-507A (R507),GG1811 / GG1878,HFC-125/HFC-143a (50.0/50.0),100.0,True,ar4,3985.0,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r507a,R-507A (R507),GG1811 / GG1878,HFC-125/HFC-143a (50.0/50.0),100.0,True,ar5,3985.0,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r507a,R-507A (R507),GG1811 / GG1878,HFC-125/HFC-143a (50.0/50.0),100.0,True,ar6_wgi,4775.0,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r507a,R-507A (R507),GG1811 / GG1878,HFC-125/HFC-143a (50.0/50.0),100.0,True,ar6_wgiii_t9,4775.5,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r507a,R-507A (R507),GG1811 / GG1878,HFC-125/HFC-143a (50.0/50.0),100.0,True,ar6_errata_2025,4605.0,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r417a,R-417A,GG1812,HFC-125/HFC-134a/HC-600(46.6/50.0/3.4),100.0,True,tw_statutory_ar5,2127.22,2127.22,0.0,derived_ok,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）
+r417a,R-417A,GG1812,HFC-125/HFC-134a/HC-600(46.6/50.0/3.4),100.0,True,ar4,,,,not_calculable,缺少可用成分值: HC-600(not_in_source)
+r417a,R-417A,GG1812,HFC-125/HFC-134a/HC-600(46.6/50.0/3.4),100.0,True,ar5,,,,not_calculable,缺少可用成分值: HC-600(not_in_source)
+r417a,R-417A,GG1812,HFC-125/HFC-134a/HC-600(46.6/50.0/3.4),100.0,True,ar6_wgi,2507.8402,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r417a,R-417A,GG1812,HFC-125/HFC-134a/HC-600(46.6/50.0/3.4),100.0,True,ar6_wgiii_t9,,,,not_calculable,缺少可用成分值: HC-600(not_in_source)
+r417a,R-417A,GG1812,HFC-125/HFC-134a/HC-600(46.6/50.0/3.4),100.0,True,ar6_errata_2025,2417.2602,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r413a,R-413A,GG1813,PFC-218/HFC-134a/HC-600a(9.0/88.0/3.0),100.0,True,tw_statutory_ar5,1945.0,1945,0.0,derived_ok,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）
+r413a,R-413A,GG1813,PFC-218/HFC-134a/HC-600a(9.0/88.0/3.0),100.0,True,ar4,,,,not_calculable,缺少可用成分值: HC-600a(not_in_source)
+r413a,R-413A,GG1813,PFC-218/HFC-134a/HC-600a(9.0/88.0/3.0),100.0,True,ar5,,,,not_calculable,缺少可用成分值: HC-600a(not_in_source)
+r413a,R-413A,GG1813,PFC-218/HFC-134a/HC-600a(9.0/88.0/3.0),100.0,True,ar6_wgi,,,,not_calculable,缺少可用成分值: HC-600a(not_in_source)
+r413a,R-413A,GG1813,PFC-218/HFC-134a/HC-600a(9.0/88.0/3.0),100.0,True,ar6_wgiii_t9,,,,not_calculable,缺少可用成分值: HC-600a(not_in_source)
+r413a,R-413A,GG1813,PFC-218/HFC-134a/HC-600a(9.0/88.0/3.0),100.0,True,ar6_errata_2025,,,,not_calculable,缺少可用成分值: HC-600a(not_in_source)
+r410a,R-410A,GG1814,HFC-32/HFC-125(50.0/50.0),100.0,True,tw_statutory_ar5,1923.5,1923.5,0.0,derived_ok,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）
+r410a,R-410A,GG1814,HFC-32/HFC-125(50.0/50.0),100.0,True,ar4,2087.5,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r410a,R-410A,GG1814,HFC-32/HFC-125(50.0/50.0),100.0,True,ar5,1923.5,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r410a,R-410A,GG1814,HFC-32/HFC-125(50.0/50.0),100.0,True,ar6_wgi,2255.5,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r410a,R-410A,GG1814,HFC-32/HFC-125(50.0/50.0),100.0,True,ar6_wgiii_t9,2257.0,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r410a,R-410A,GG1814,HFC-32/HFC-125(50.0/50.0),100.0,True,ar6_errata_2025,2176.5,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r408a,R-408A,GG1815,HFC-125/HFC-143a/HCFC-22(7.0/46.0/47.0),100.0,True,tw_statutory_ar5,2429.9,2429.9,0.0,derived_ok,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）
+r408a,R-408A,GG1815,HFC-125/HFC-143a/HCFC-22(7.0/46.0/47.0),100.0,True,ar4,3151.9,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r408a,R-408A,GG1815,HFC-125/HFC-143a/HCFC-22(7.0/46.0/47.0),100.0,True,ar5,3257.1,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r408a,R-408A,GG1815,HFC-125/HFC-143a/HCFC-22(7.0/46.0/47.0),100.0,True,ar6_wgi,3855.6,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r408a,R-408A,GG1815,HFC-125/HFC-143a/HCFC-22(7.0/46.0/47.0),100.0,True,ar6_wgiii_t9,,,,not_calculable,缺少可用成分值: HCFC-22(not_in_source)
+r408a,R-408A,GG1815,HFC-125/HFC-143a/HCFC-22(7.0/46.0/47.0),100.0,True,ar6_errata_2025,3717.0,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r407c,R-407C,GG1816,HFC-32/HFC-125/HFC-134a(23.0/25.0/52.0),100.0,True,tw_statutory_ar5,1624.21,1624.21,0.0,derived_ok,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）
+r407c,R-407C,GG1816,HFC-32/HFC-125/HFC-134a(23.0/25.0/52.0),100.0,True,ar4,1773.85,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r407c,R-407C,GG1816,HFC-32/HFC-125/HFC-134a(23.0/25.0/52.0),100.0,True,ar5,1624.21,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r407c,R-407C,GG1816,HFC-32/HFC-125/HFC-134a(23.0/25.0/52.0),100.0,True,ar6_wgi,1907.93,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r407c,R-407C,GG1816,HFC-32/HFC-125/HFC-134a(23.0/25.0/52.0),100.0,True,ar6_wgiii_t9,1906.62,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r407c,R-407C,GG1816,HFC-32/HFC-125/HFC-134a(23.0/25.0/52.0),100.0,True,ar6_errata_2025,1837.79,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r407b,R-407B,GG1817,HFC-32/HFC-125/HFC-134a(10.0/70.0/20.0),100.0,True,tw_statutory_ar5,2546.7,2546.7,0.0,derived_ok,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）
+r407b,R-407B,GG1817,HFC-32/HFC-125/HFC-134a(10.0/70.0/20.0),100.0,True,ar4,2803.5,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r407b,R-407B,GG1817,HFC-32/HFC-125/HFC-134a(10.0/70.0/20.0),100.0,True,ar5,2546.7,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r407b,R-407B,GG1817,HFC-32/HFC-125/HFC-134a(10.0/70.0/20.0),100.0,True,ar6_wgi,3001.1,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r407b,R-407B,GG1817,HFC-32/HFC-125/HFC-134a(10.0/70.0/20.0),100.0,True,ar6_wgiii_t9,3003.0,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r407b,R-407B,GG1817,HFC-32/HFC-125/HFC-134a(10.0/70.0/20.0),100.0,True,ar6_errata_2025,2895.3,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r407a,R-407A,GG1818,HFC-32/HFC-125/HFC-134a(20.0/40.0/40.0),100.0,True,tw_statutory_ar5,1923.4,1923.4,0.0,derived_ok,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）
+r407a,R-407A,GG1818,HFC-32/HFC-125/HFC-134a(20.0/40.0/40.0),100.0,True,ar4,2107.0,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r407a,R-407A,GG1818,HFC-32/HFC-125/HFC-134a(20.0/40.0/40.0),100.0,True,ar5,1923.4,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r407a,R-407A,GG1818,HFC-32/HFC-125/HFC-134a(20.0/40.0/40.0),100.0,True,ar6_wgi,2262.2,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r407a,R-407A,GG1818,HFC-32/HFC-125/HFC-134a(20.0/40.0/40.0),100.0,True,ar6_wgiii_t9,2262.0,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r407a,R-407A,GG1818,HFC-32/HFC-125/HFC-134a(20.0/40.0/40.0),100.0,True,ar6_errata_2025,2180.6,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r404a,R-404A,GG1819,HFC-125/HFC-143a/HFC-134a(44.0/52.0/4.0),100.0,True,tw_statutory_ar5,3942.8,3942.8,0.0,derived_ok,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）
+r404a,R-404A,GG1819,HFC-125/HFC-143a/HFC-134a(44.0/52.0/4.0),100.0,True,ar4,3921.6,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r404a,R-404A,GG1819,HFC-125/HFC-143a/HFC-134a(44.0/52.0/4.0),100.0,True,ar5,3942.8,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r404a,R-404A,GG1819,HFC-125/HFC-143a/HFC-134a(44.0/52.0/4.0),100.0,True,ar6_wgi,4728.0,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r404a,R-404A,GG1819,HFC-125/HFC-143a/HFC-134a(44.0/52.0/4.0),100.0,True,ar6_wgiii_t9,4728.04,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r404a,R-404A,GG1819,HFC-125/HFC-143a/HFC-134a(44.0/52.0/4.0),100.0,True,ar6_errata_2025,4559.2,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r401b,R-401B,GG1820,HCFC-22/HFC-152a/HCFC-124(61.0/11.0/28.0),100.0,True,tw_statutory_ar5,15.18,15.18,0.0,derived_ok,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）
+r401b,R-401B,GG1820,HCFC-22/HFC-152a/HCFC-124(61.0/11.0/28.0),100.0,True,ar4,1288.26,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r401b,R-401B,GG1820,HCFC-22/HFC-152a/HCFC-124(61.0/11.0/28.0),100.0,True,ar5,1236.34,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r401b,R-401B,GG1820,HCFC-22/HFC-152a/HCFC-124(61.0/11.0/28.0),100.0,True,ar6_wgi,1380.8,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r401b,R-401B,GG1820,HCFC-22/HFC-152a/HCFC-124(61.0/11.0/28.0),100.0,True,ar6_wgiii_t9,,,,not_calculable,"缺少可用成分值: HCFC-22(not_in_source), HCFC-124(not_in_source)"
+r401b,R-401B,GG1820,HCFC-22/HFC-152a/HCFC-124(61.0/11.0/28.0),100.0,True,ar6_errata_2025,1331.28,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r401a,R-401A,GG1821,HCFC-22/HFC-152a/HCFC-124(53.0/13.0/34.0),100.0,True,tw_statutory_ar5,17.94,17.94,0.0,derived_ok,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）
+r401a,R-401A,GG1821,HCFC-22/HFC-152a/HCFC-124(53.0/13.0/34.0),100.0,True,ar4,1182.48,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r401a,R-401A,GG1821,HCFC-22/HFC-152a/HCFC-124(53.0/13.0/34.0),100.0,True,ar5,1129.92,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r401a,R-401A,GG1821,HCFC-22/HFC-152a/HCFC-124(53.0/13.0/34.0),100.0,True,ar6_wgi,1263.1,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r401a,R-401A,GG1821,HCFC-22/HFC-152a/HCFC-124(53.0/13.0/34.0),100.0,True,ar6_wgiii_t9,,,,not_calculable,"缺少可用成分值: HCFC-22(not_in_source), HCFC-124(not_in_source)"
+r401a,R-401A,GG1821,HCFC-22/HFC-152a/HCFC-124(53.0/13.0/34.0),100.0,True,ar6_errata_2025,1217.74,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r401c,R-401C,GG1842,HCFC-22/HFC-152a/HCFC-124(33.0/15.0/52.0),100.0,True,tw_statutory_ar5,20.7,20.7,0.0,derived_ok,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）
+r401c,R-401C,GG1842,HCFC-22/HFC-152a/HCFC-124(33.0/15.0/52.0),100.0,True,ar4,932.58,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r401c,R-401C,GG1842,HCFC-22/HFC-152a/HCFC-124(33.0/15.0/52.0),100.0,True,ar5,875.54,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r401c,R-401C,GG1842,HCFC-22/HFC-152a/HCFC-124(33.0/15.0/52.0),100.0,True,ar6_wgi,981.84,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r401c,R-401C,GG1842,HCFC-22/HFC-152a/HCFC-124(33.0/15.0/52.0),100.0,True,ar6_wgiii_t9,,,,not_calculable,"缺少可用成分值: HCFC-22(not_in_source), HCFC-124(not_in_source)"
+r401c,R-401C,GG1842,HCFC-22/HFC-152a/HCFC-124(33.0/15.0/52.0),100.0,True,ar6_errata_2025,946.4,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r402a,R-402A,GG1843,HFC-125/HC-290/HCFC-22(60.0/2.0/38.0),100.0,True,tw_statutory_ar5,1902.0,1902,0.0,derived_ok,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）
+r402a,R-402A,GG1843,HFC-125/HC-290/HCFC-22(60.0/2.0/38.0),100.0,True,ar4,,,,not_calculable,缺少可用成分值: HC-290(not_in_source)
+r402a,R-402A,GG1843,HFC-125/HC-290/HCFC-22(60.0/2.0/38.0),100.0,True,ar5,,,,not_calculable,缺少可用成分值: HC-290(not_in_source)
+r402a,R-402A,GG1843,HFC-125/HC-290/HCFC-22(60.0/2.0/38.0),100.0,True,ar6_wgi,2988.8004,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r402a,R-402A,GG1843,HFC-125/HC-290/HCFC-22(60.0/2.0/38.0),100.0,True,ar6_wgiii_t9,,,,not_calculable,"缺少可用成分值: HC-290(not_in_source), HCFC-22(not_in_source)"
+r402a,R-402A,GG1843,HFC-125/HC-290/HCFC-22(60.0/2.0/38.0),100.0,True,ar6_errata_2025,2884.2004,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r402b,R-402B,GG1844,HFC-125/HC-290/HCFC-22(38.0/2.0/60.0),100.0,True,tw_statutory_ar5,1204.6,1204.6,0.0,derived_ok,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）
+r402b,R-402B,GG1844,HFC-125/HC-290/HCFC-22(38.0/2.0/60.0),100.0,True,ar4,,,,not_calculable,缺少可用成分值: HC-290(not_in_source)
+r402b,R-402B,GG1844,HFC-125/HC-290/HCFC-22(38.0/2.0/60.0),100.0,True,ar5,,,,not_calculable,缺少可用成分值: HC-290(not_in_source)
+r402b,R-402B,GG1844,HFC-125/HC-290/HCFC-22(38.0/2.0/60.0),100.0,True,ar6_wgi,2597.2004,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r402b,R-402B,GG1844,HFC-125/HC-290/HCFC-22(38.0/2.0/60.0),100.0,True,ar6_wgiii_t9,,,,not_calculable,"缺少可用成分值: HC-290(not_in_source), HCFC-22(not_in_source)"
+r402b,R-402B,GG1844,HFC-125/HC-290/HCFC-22(38.0/2.0/60.0),100.0,True,ar6_errata_2025,2505.8004,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r403a,R-403A,GG1845,HC-290/HCFC-22/PFC-218(5.0/75.0/20.0),100.0,True,tw_statutory_ar5,1780.0,1780,0.0,derived_ok,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）
+r403a,R-403A,GG1845,HC-290/HCFC-22/PFC-218(5.0/75.0/20.0),100.0,True,ar4,,,,not_calculable,缺少可用成分值: HC-290(not_in_source)
+r403a,R-403A,GG1845,HC-290/HCFC-22/PFC-218(5.0/75.0/20.0),100.0,True,ar5,,,,not_calculable,缺少可用成分值: HC-290(not_in_source)
+r403a,R-403A,GG1845,HC-290/HCFC-22/PFC-218(5.0/75.0/20.0),100.0,True,ar6_wgi,3328.001,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r403a,R-403A,GG1845,HC-290/HCFC-22/PFC-218(5.0/75.0/20.0),100.0,True,ar6_wgiii_t9,,,,not_calculable,"缺少可用成分值: HC-290(not_in_source), HCFC-22(not_in_source)"
+r403a,R-403A,GG1845,HC-290/HCFC-22/PFC-218(5.0/75.0/20.0),100.0,True,ar6_errata_2025,3207.501,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r403b,R-403B,GG1846,HC-290/HCFC-22/PFC-218(5.0/56.0/39.0),100.0,True,tw_statutory_ar5,3471.0,3471,0.0,derived_ok,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）
+r403b,R-403B,GG1846,HC-290/HCFC-22/PFC-218(5.0/56.0/39.0),100.0,True,ar4,,,,not_calculable,缺少可用成分值: HC-290(not_in_source)
+r403b,R-403B,GG1846,HC-290/HCFC-22/PFC-218(5.0/56.0/39.0),100.0,True,ar5,,,,not_calculable,缺少可用成分值: HC-290(not_in_source)
+r403b,R-403B,GG1846,HC-290/HCFC-22/PFC-218(5.0/56.0/39.0),100.0,True,ar6_wgi,4720.701,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r403b,R-403B,GG1846,HC-290/HCFC-22/PFC-218(5.0/56.0/39.0),100.0,True,ar6_wgiii_t9,,,,not_calculable,"缺少可用成分值: HC-290(not_in_source), HCFC-22(not_in_source)"
+r403b,R-403B,GG1846,HC-290/HCFC-22/PFC-218(5.0/56.0/39.0),100.0,True,ar6_errata_2025,4548.901,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r405a,R-405A,GG1847,HCFC-22/HFC-152a/HCFC-142b/PFC-318(45.0/7.0/5.5/42.5),100.0,True,tw_statutory_ar5,4064.16,4064.16,0.0,derived_ok,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）
+r405a,R-405A,GG1847,HCFC-22/HFC-152a/HCFC-142b/PFC-318(45.0/7.0/5.5/42.5),100.0,True,ar4,5327.73,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r405a,R-405A,GG1847,HCFC-22/HFC-152a/HCFC-142b/PFC-318(45.0/7.0/5.5/42.5),100.0,True,ar5,4965.06,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r405a,R-405A,GG1847,HCFC-22/HFC-152a/HCFC-142b/PFC-318(45.0/7.0/5.5/42.5),100.0,True,ar6_wgi,5354.98,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r405a,R-405A,GG1847,HCFC-22/HFC-152a/HCFC-142b/PFC-318(45.0/7.0/5.5/42.5),100.0,True,ar6_wgiii_t9,,,,not_calculable,"缺少可用成分值: HCFC-22(not_in_source), HCFC-142b(not_in_source)"
+r405a,R-405A,GG1847,HCFC-22/HFC-152a/HCFC-142b/PFC-318(45.0/7.0/5.5/42.5),100.0,True,ar6_errata_2025,5156.61,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r406a,R-406A,GG1848,HCFC-22/HC-600a/HCFC-142b (55.0/14.0/41.0),110.0,False,tw_statutory_ar5,,,,blocked_invalid_composition,組成合計 110.0% ≠ 100%，阻擋計算
+r406a,R-406A,GG1848,HCFC-22/HC-600a/HCFC-142b (55.0/14.0/41.0),110.0,False,ar4,,,,blocked_invalid_composition,組成合計 110.0% ≠ 100%，阻擋計算
+r406a,R-406A,GG1848,HCFC-22/HC-600a/HCFC-142b (55.0/14.0/41.0),110.0,False,ar5,,,,blocked_invalid_composition,組成合計 110.0% ≠ 100%，阻擋計算
+r406a,R-406A,GG1848,HCFC-22/HC-600a/HCFC-142b (55.0/14.0/41.0),110.0,False,ar6_wgi,,,,blocked_invalid_composition,組成合計 110.0% ≠ 100%，阻擋計算
+r406a,R-406A,GG1848,HCFC-22/HC-600a/HCFC-142b (55.0/14.0/41.0),110.0,False,ar6_wgiii_t9,,,,blocked_invalid_composition,組成合計 110.0% ≠ 100%，阻擋計算
+r406a,R-406A,GG1848,HCFC-22/HC-600a/HCFC-142b (55.0/14.0/41.0),110.0,False,ar6_errata_2025,,,,blocked_invalid_composition,組成合計 110.0% ≠ 100%，阻擋計算
+r407d,R-407D,GG1849,HFC-32/HFC-125/HFC-134a(15.0/15.0/70.0),100.0,True,tw_statutory_ar5,1487.05,1487.05,0.0,derived_ok,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）
+r407d,R-407D,GG1849,HFC-32/HFC-125/HFC-134a(15.0/15.0/70.0),100.0,True,ar4,1627.25,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r407d,R-407D,GG1849,HFC-32/HFC-125/HFC-134a(15.0/15.0/70.0),100.0,True,ar5,1487.05,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r407d,R-407D,GG1849,HFC-32/HFC-125/HFC-134a(15.0/15.0/70.0),100.0,True,ar6_wgi,1747.65,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r407d,R-407D,GG1849,HFC-32/HFC-125/HFC-134a(15.0/15.0/70.0),100.0,True,ar6_wgiii_t9,1745.3,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r407d,R-407D,GG1849,HFC-32/HFC-125/HFC-134a(15.0/15.0/70.0),100.0,True,ar6_errata_2025,1681.95,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r407e,R-407E,GG1850,HFC-32/HFC-125/HFC-134a(25.0/15.0/60.0),100.0,True,tw_statutory_ar5,1424.75,1424.75,0.0,derived_ok,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）
+r407e,R-407E,GG1850,HFC-32/HFC-125/HFC-134a(25.0/15.0/60.0),100.0,True,ar4,1551.75,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r407e,R-407E,GG1850,HFC-32/HFC-125/HFC-134a(25.0/15.0/60.0),100.0,True,ar5,1424.75,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r407e,R-407E,GG1850,HFC-32/HFC-125/HFC-134a(25.0/15.0/60.0),100.0,True,ar6_wgi,1671.75,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r407e,R-407E,GG1850,HFC-32/HFC-125/HFC-134a(25.0/15.0/60.0),100.0,True,ar6_wgiii_t9,1669.7,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r407e,R-407E,GG1850,HFC-32/HFC-125/HFC-134a(25.0/15.0/60.0),100.0,True,ar6_errata_2025,1609.25,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r409a,R-409A,GG1851,HCFC-22/HCFC-124/HCFC-142b (60.0/25.0/15.0),100.0,True,tw_statutory_ar5,0.0,,,derived_ok,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）
+r409a,R-409A,GG1851,HCFC-22/HCFC-124/HCFC-142b (60.0/25.0/15.0),100.0,True,ar4,1584.75,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r409a,R-409A,GG1851,HCFC-22/HCFC-124/HCFC-142b (60.0/25.0/15.0),100.0,True,ar5,1484.75,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r409a,R-409A,GG1851,HCFC-22/HCFC-124/HCFC-142b (60.0/25.0/15.0),100.0,True,ar6_wgi,1670.25,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r409a,R-409A,GG1851,HCFC-22/HCFC-124/HCFC-142b (60.0/25.0/15.0),100.0,True,ar6_wgiii_t9,,,,not_calculable,"缺少可用成分值: HCFC-22(not_in_source), HCFC-124(not_in_source), HCFC-142b(not_in_source)"
+r409a,R-409A,GG1851,HCFC-22/HCFC-124/HCFC-142b (60.0/25.0/15.0),100.0,True,ar6_errata_2025,1609.25,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r409b,R-409B,GG1852,HCFC-22/HCFC-124/HCFC-142b (65.0/25.0/10.0),100.0,True,tw_statutory_ar5,0.0,,,derived_ok,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）
+r409b,R-409B,GG1852,HCFC-22/HCFC-124/HCFC-142b (65.0/25.0/10.0),100.0,True,ar4,1559.75,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r409b,R-409B,GG1852,HCFC-22/HCFC-124/HCFC-142b (65.0/25.0/10.0),100.0,True,ar5,1473.75,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r409b,R-409B,GG1852,HCFC-22/HCFC-124/HCFC-142b (65.0/25.0/10.0),100.0,True,ar6_wgi,1653.25,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r409b,R-409B,GG1852,HCFC-22/HCFC-124/HCFC-142b (65.0/25.0/10.0),100.0,True,ar6_wgiii_t9,,,,not_calculable,"缺少可用成分值: HCFC-22(not_in_source), HCFC-124(not_in_source), HCFC-142b(not_in_source)"
+r409b,R-409B,GG1852,HCFC-22/HCFC-124/HCFC-142b (65.0/25.0/10.0),100.0,True,ar6_errata_2025,1593.25,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r410b,R-410B,GG1853,HFC-32/HFC-125(45.0/55.0),100.0,True,tw_statutory_ar5,2048.15,2048.15,0.0,derived_ok,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）
+r410b,R-410B,GG1853,HFC-32/HFC-125(45.0/55.0),100.0,True,ar4,2228.75,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r410b,R-410B,GG1853,HFC-32/HFC-125(45.0/55.0),100.0,True,ar5,2048.15,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r410b,R-410B,GG1853,HFC-32/HFC-125(45.0/55.0),100.0,True,ar6_wgi,2403.95,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r410b,R-410B,GG1853,HFC-32/HFC-125(45.0/55.0),100.0,True,ar6_wgiii_t9,2405.7,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r410b,R-410B,GG1853,HFC-32/HFC-125(45.0/55.0),100.0,True,ar6_errata_2025,2319.85,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r411a,R-411A,GG1854,HC-1270/HCFC-22/HFC-152a(1.5/87.5/11.0),100.0,True,tw_statutory_ar5,15.18,15.18,0.0,derived_ok,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）
+r411a,R-411A,GG1854,HC-1270/HCFC-22/HFC-152a(1.5/87.5/11.0),100.0,True,ar4,,,,not_calculable,缺少可用成分值: HC-1270
+r411a,R-411A,GG1854,HC-1270/HCFC-22/HFC-152a(1.5/87.5/11.0),100.0,True,ar5,,,,not_calculable,缺少可用成分值: HC-1270
+r411a,R-411A,GG1854,HC-1270/HCFC-22/HFC-152a(1.5/87.5/11.0),100.0,True,ar6_wgi,,,,not_calculable,缺少可用成分值: HC-1270
+r411a,R-411A,GG1854,HC-1270/HCFC-22/HFC-152a(1.5/87.5/11.0),100.0,True,ar6_wgiii_t9,,,,not_calculable,"缺少可用成分值: HC-1270, HCFC-22(not_in_source)"
+r411a,R-411A,GG1854,HC-1270/HCFC-22/HFC-152a(1.5/87.5/11.0),100.0,True,ar6_errata_2025,,,,not_calculable,缺少可用成分值: HC-1270
+r411b,R-411B,GG1855,HC-1270/HCFC-22/HFC-152a(3.0/94.0/3.0),100.0,True,tw_statutory_ar5,4.14,4.14,0.0,derived_ok,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）
+r411b,R-411B,GG1855,HC-1270/HCFC-22/HFC-152a(3.0/94.0/3.0),100.0,True,ar4,,,,not_calculable,缺少可用成分值: HC-1270
+r411b,R-411B,GG1855,HC-1270/HCFC-22/HFC-152a(3.0/94.0/3.0),100.0,True,ar5,,,,not_calculable,缺少可用成分值: HC-1270
+r411b,R-411B,GG1855,HC-1270/HCFC-22/HFC-152a(3.0/94.0/3.0),100.0,True,ar6_wgi,,,,not_calculable,缺少可用成分值: HC-1270
+r411b,R-411B,GG1855,HC-1270/HCFC-22/HFC-152a(3.0/94.0/3.0),100.0,True,ar6_wgiii_t9,,,,not_calculable,"缺少可用成分值: HC-1270, HCFC-22(not_in_source)"
+r411b,R-411B,GG1855,HC-1270/HCFC-22/HFC-152a(3.0/94.0/3.0),100.0,True,ar6_errata_2025,,,,not_calculable,缺少可用成分值: HC-1270
+r411c,R-411C,GG1856,HC-1270/HCFC-22/HFC-152a(3.0/95.5/1.5),100.0,True,tw_statutory_ar5,2.07,2.07,0.0,derived_ok,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）
+r411c,R-411C,GG1856,HC-1270/HCFC-22/HFC-152a(3.0/95.5/1.5),100.0,True,ar4,,,,not_calculable,缺少可用成分值: HC-1270
+r411c,R-411C,GG1856,HC-1270/HCFC-22/HFC-152a(3.0/95.5/1.5),100.0,True,ar5,,,,not_calculable,缺少可用成分值: HC-1270
+r411c,R-411C,GG1856,HC-1270/HCFC-22/HFC-152a(3.0/95.5/1.5),100.0,True,ar6_wgi,,,,not_calculable,缺少可用成分值: HC-1270
+r411c,R-411C,GG1856,HC-1270/HCFC-22/HFC-152a(3.0/95.5/1.5),100.0,True,ar6_wgiii_t9,,,,not_calculable,"缺少可用成分值: HC-1270, HCFC-22(not_in_source)"
+r411c,R-411C,GG1856,HC-1270/HCFC-22/HFC-152a(3.0/95.5/1.5),100.0,True,ar6_errata_2025,,,,not_calculable,缺少可用成分值: HC-1270
+r412a,R-412A,GG1857,HCFC-22/PFC-218/HCFC-142b(70.0/5.0/25.0),100.0,True,tw_statutory_ar5,445.0,445,0.0,derived_ok,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）
+r412a,R-412A,GG1857,HCFC-22/PFC-218/HCFC-142b(70.0/5.0/25.0),100.0,True,ar4,2286.0,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r412a,R-412A,GG1857,HCFC-22/PFC-218/HCFC-142b(70.0/5.0/25.0),100.0,True,ar5,2172.0,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r412a,R-412A,GG1857,HCFC-22/PFC-218/HCFC-142b(70.0/5.0/25.0),100.0,True,ar6_wgi,2411.5,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r412a,R-412A,GG1857,HCFC-22/PFC-218/HCFC-142b(70.0/5.0/25.0),100.0,True,ar6_wgiii_t9,,,,not_calculable,"缺少可用成分值: HCFC-22(not_in_source), HCFC-142b(not_in_source)"
+r412a,R-412A,GG1857,HCFC-22/PFC-218/HCFC-142b(70.0/5.0/25.0),100.0,True,ar6_errata_2025,2323.0,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r414a,R-414A,GG1858,HCFC-22/HCFC-124/HC-600a/HCFC-142b (51.0/28.5/4.0/16.5),100.0,True,tw_statutory_ar5,0.0,,,derived_ok,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）
+r414a,R-414A,GG1858,HCFC-22/HCFC-124/HC-600a/HCFC-142b (51.0/28.5/4.0/16.5),100.0,True,ar4,,,,not_calculable,缺少可用成分值: HC-600a(not_in_source)
+r414a,R-414A,GG1858,HCFC-22/HCFC-124/HC-600a/HCFC-142b (51.0/28.5/4.0/16.5),100.0,True,ar5,,,,not_calculable,缺少可用成分值: HC-600a(not_in_source)
+r414a,R-414A,GG1858,HCFC-22/HCFC-124/HC-600a/HCFC-142b (51.0/28.5/4.0/16.5),100.0,True,ar6_wgi,,,,not_calculable,缺少可用成分值: HC-600a(not_in_source)
+r414a,R-414A,GG1858,HCFC-22/HCFC-124/HC-600a/HCFC-142b (51.0/28.5/4.0/16.5),100.0,True,ar6_wgiii_t9,,,,not_calculable,"缺少可用成分值: HCFC-22(not_in_source), HCFC-124(not_in_source), HC-600a(not_in_source), HCFC-142b(not_in_source)"
+r414a,R-414A,GG1858,HCFC-22/HCFC-124/HC-600a/HCFC-142b (51.0/28.5/4.0/16.5),100.0,True,ar6_errata_2025,,,,not_calculable,缺少可用成分值: HC-600a(not_in_source)
+r414b,R-414B,GG1859,HCFC-22/HCFC-124/HC-600a/HCFC-142b (50.0/39.0/1.5/9.5),100.0,True,tw_statutory_ar5,0.0,,,derived_ok,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）
+r414b,R-414B,GG1859,HCFC-22/HCFC-124/HC-600a/HCFC-142b (50.0/39.0/1.5/9.5),100.0,True,ar4,,,,not_calculable,缺少可用成分值: HC-600a(not_in_source)
+r414b,R-414B,GG1859,HCFC-22/HCFC-124/HC-600a/HCFC-142b (50.0/39.0/1.5/9.5),100.0,True,ar5,,,,not_calculable,缺少可用成分值: HC-600a(not_in_source)
+r414b,R-414B,GG1859,HCFC-22/HCFC-124/HC-600a/HCFC-142b (50.0/39.0/1.5/9.5),100.0,True,ar6_wgi,,,,not_calculable,缺少可用成分值: HC-600a(not_in_source)
+r414b,R-414B,GG1859,HCFC-22/HCFC-124/HC-600a/HCFC-142b (50.0/39.0/1.5/9.5),100.0,True,ar6_wgiii_t9,,,,not_calculable,"缺少可用成分值: HCFC-22(not_in_source), HCFC-124(not_in_source), HC-600a(not_in_source), HCFC-142b(not_in_source)"
+r414b,R-414B,GG1859,HCFC-22/HCFC-124/HC-600a/HCFC-142b (50.0/39.0/1.5/9.5),100.0,True,ar6_errata_2025,,,,not_calculable,缺少可用成分值: HC-600a(not_in_source)
+r415a,R-415A,GG1860,HCFC-22/HFC-152a(82.0/18.0),100.0,True,tw_statutory_ar5,24.84,24.84,0.0,derived_ok,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）
+r415a,R-415A,GG1860,HCFC-22/HFC-152a(82.0/18.0),100.0,True,ar4,1506.52,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r415a,R-415A,GG1860,HCFC-22/HFC-152a(82.0/18.0),100.0,True,ar5,1468.04,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r415a,R-415A,GG1860,HCFC-22/HFC-152a(82.0/18.0),100.0,True,ar6_wgi,1636.72,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r415a,R-415A,GG1860,HCFC-22/HFC-152a(82.0/18.0),100.0,True,ar6_wgiii_t9,,,,not_calculable,缺少可用成分值: HCFC-22(not_in_source)
+r415a,R-415A,GG1860,HCFC-22/HFC-152a(82.0/18.0),100.0,True,ar6_errata_2025,1578.24,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r415b,R-415B,GG1861,HCFC-22/HFC-152a(25.0/75.0),100.0,True,tw_statutory_ar5,103.5,103.5,0.0,derived_ok,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）
+r415b,R-415B,GG1861,HCFC-22/HFC-152a(25.0/75.0),100.0,True,ar4,545.5,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r415b,R-415B,GG1861,HCFC-22/HFC-152a(25.0/75.0),100.0,True,ar5,543.5,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r415b,R-415B,GG1861,HCFC-22/HFC-152a(25.0/75.0),100.0,True,ar6_wgi,613.0,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r415b,R-415B,GG1861,HCFC-22/HFC-152a(25.0/75.0),100.0,True,ar6_wgiii_t9,,,,not_calculable,缺少可用成分值: HCFC-22(not_in_source)
+r415b,R-415B,GG1861,HCFC-22/HFC-152a(25.0/75.0),100.0,True,ar6_errata_2025,591.0,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r416a,R-416A,GG1862,HFC-134a/HCFC-124/HC-600(59.0/39.5/1.5),100.0,True,tw_statutory_ar5,767.0,767,0.0,derived_ok,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）
+r416a,R-416A,GG1862,HFC-134a/HCFC-124/HC-600(59.0/39.5/1.5),100.0,True,ar4,,,,not_calculable,缺少可用成分值: HC-600(not_in_source)
+r416a,R-416A,GG1862,HFC-134a/HCFC-124/HC-600(59.0/39.5/1.5),100.0,True,ar5,,,,not_calculable,缺少可用成分值: HC-600(not_in_source)
+r416a,R-416A,GG1862,HFC-134a/HCFC-124/HC-600(59.0/39.5/1.5),100.0,True,ar6_wgi,1138.5151,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r416a,R-416A,GG1862,HFC-134a/HCFC-124/HC-600(59.0/39.5/1.5),100.0,True,ar6_wgiii_t9,,,,not_calculable,"缺少可用成分值: HCFC-124(not_in_source), HC-600(not_in_source)"
+r416a,R-416A,GG1862,HFC-134a/HCFC-124/HC-600(59.0/39.5/1.5),100.0,True,ar6_errata_2025,1094.4251,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r418a,R-418A,GG1863,HC-290/HCFC-22/HFC-152a(1.5/96.0/2.5),100.0,True,tw_statutory_ar5,3.45,3.45,0.0,derived_ok,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）
+r418a,R-418A,GG1863,HC-290/HCFC-22/HFC-152a(1.5/96.0/2.5),100.0,True,ar4,,,,not_calculable,缺少可用成分值: HC-290(not_in_source)
+r418a,R-418A,GG1863,HC-290/HCFC-22/HFC-152a(1.5/96.0/2.5),100.0,True,ar5,,,,not_calculable,缺少可用成分值: HC-290(not_in_source)
+r418a,R-418A,GG1863,HC-290/HCFC-22/HFC-152a(1.5/96.0/2.5),100.0,True,ar6_wgi,1885.7003,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r418a,R-418A,GG1863,HC-290/HCFC-22/HFC-152a(1.5/96.0/2.5),100.0,True,ar6_wgiii_t9,,,,not_calculable,"缺少可用成分值: HC-290(not_in_source), HCFC-22(not_in_source)"
+r418a,R-418A,GG1863,HC-290/HCFC-22/HFC-152a(1.5/96.0/2.5),100.0,True,ar6_errata_2025,1818.3503,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r419a,R-419A,GG1864,HFC-125/HFC-134a/HE-E170(77.0/19.0/4.0),100.0,True,tw_statutory_ar5,2687.9,2687.9,0.0,derived_ok,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）
+r419a,R-419A,GG1864,HFC-125/HFC-134a/HE-E170(77.0/19.0/4.0),100.0,True,ar4,,,,not_calculable,缺少可用成分值: HE-E170
+r419a,R-419A,GG1864,HFC-125/HFC-134a/HE-E170(77.0/19.0/4.0),100.0,True,ar5,,,,not_calculable,缺少可用成分值: HE-E170
+r419a,R-419A,GG1864,HFC-125/HFC-134a/HE-E170(77.0/19.0/4.0),100.0,True,ar6_wgi,,,,not_calculable,缺少可用成分值: HE-E170
+r419a,R-419A,GG1864,HFC-125/HFC-134a/HE-E170(77.0/19.0/4.0),100.0,True,ar6_wgiii_t9,,,,not_calculable,缺少可用成分值: HE-E170
+r419a,R-419A,GG1864,HFC-125/HFC-134a/HE-E170(77.0/19.0/4.0),100.0,True,ar6_errata_2025,,,,not_calculable,缺少可用成分值: HE-E170
+r420a,R-420A,GG1865,HFC-134a/HCFC-142b(88.0/12.0),100.0,True,tw_statutory_ar5,1144.0,1144,0.0,derived_ok,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）
+r420a,R-420A,GG1865,HFC-134a/HCFC-142b(88.0/12.0),100.0,True,ar4,1535.6,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r420a,R-420A,GG1865,HFC-134a/HCFC-142b(88.0/12.0),100.0,True,ar5,1381.6,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r420a,R-420A,GG1865,HFC-134a/HCFC-142b(88.0/12.0),100.0,True,ar6_wgi,1622.4,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r420a,R-420A,GG1865,HFC-134a/HCFC-142b(88.0/12.0),100.0,True,ar6_wgiii_t9,,,,not_calculable,缺少可用成分值: HCFC-142b(not_in_source)
+r420a,R-420A,GG1865,HFC-134a/HCFC-142b(88.0/12.0),100.0,True,ar6_errata_2025,1558.8,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r421a,R-421A,GG1866,HFC-125/HFC-134a(58.0/42.0),100.0,True,tw_statutory_ar5,2384.6,2384.6,0.0,derived_ok,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）
+r421a,R-421A,GG1866,HFC-125/HFC-134a(58.0/42.0),100.0,True,ar4,2630.6,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r421a,R-421A,GG1866,HFC-125/HFC-134a(58.0/42.0),100.0,True,ar5,2384.6,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r421a,R-421A,GG1866,HFC-125/HFC-134a(58.0/42.0),100.0,True,ar6_wgi,2811.8,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r421a,R-421A,GG1866,HFC-125/HFC-134a(58.0/42.0),100.0,True,ar6_wgiii_t9,2812.44,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r421a,R-421A,GG1866,HFC-125/HFC-134a(58.0/42.0),100.0,True,ar6_errata_2025,2711.2,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r421b,R-421B,GG1867,HFC-125/HFC-134a(85.0/15.0),100.0,True,tw_statutory_ar5,2889.5,2889.5,0.0,derived_ok,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）
+r421b,R-421B,GG1867,HFC-125/HFC-134a(85.0/15.0),100.0,True,ar4,3189.5,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r421b,R-421B,GG1867,HFC-125/HFC-134a(85.0/15.0),100.0,True,ar5,2889.5,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r421b,R-421B,GG1867,HFC-125/HFC-134a(85.0/15.0),100.0,True,ar6_wgi,3408.5,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r421b,R-421B,GG1867,HFC-125/HFC-134a(85.0/15.0),100.0,True,ar6_wgiii_t9,3411.3,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r421b,R-421B,GG1867,HFC-125/HFC-134a(85.0/15.0),100.0,True,ar6_errata_2025,3289.0,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r422a,R-422A,GG1868,HFC-125/HFC-134a/HC-600a(85.1/11.5/3.4),100.0,True,tw_statutory_ar5,2847.17,2847.17,0.0,derived_ok,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）
+r422a,R-422A,GG1868,HFC-125/HFC-134a/HC-600a(85.1/11.5/3.4),100.0,True,ar4,,,,not_calculable,缺少可用成分值: HC-600a(not_in_source)
+r422a,R-422A,GG1868,HFC-125/HFC-134a/HC-600a(85.1/11.5/3.4),100.0,True,ar5,,,,not_calculable,缺少可用成分值: HC-600a(not_in_source)
+r422a,R-422A,GG1868,HFC-125/HFC-134a/HC-600a(85.1/11.5/3.4),100.0,True,ar6_wgi,,,,not_calculable,缺少可用成分值: HC-600a(not_in_source)
+r422a,R-422A,GG1868,HFC-125/HFC-134a/HC-600a(85.1/11.5/3.4),100.0,True,ar6_wgiii_t9,,,,not_calculable,缺少可用成分值: HC-600a(not_in_source)
+r422a,R-422A,GG1868,HFC-125/HFC-134a/HC-600a(85.1/11.5/3.4),100.0,True,ar6_errata_2025,,,,not_calculable,缺少可用成分值: HC-600a(not_in_source)
+r422b,R-422B,GG1869,HFC-125/HFC-134a/HC-600a(55.0/42.0/3.0),100.0,True,tw_statutory_ar5,2289.5,2289.5,0.0,derived_ok,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）
+r422b,R-422B,GG1869,HFC-125/HFC-134a/HC-600a(55.0/42.0/3.0),100.0,True,ar4,,,,not_calculable,缺少可用成分值: HC-600a(not_in_source)
+r422b,R-422B,GG1869,HFC-125/HFC-134a/HC-600a(55.0/42.0/3.0),100.0,True,ar5,,,,not_calculable,缺少可用成分值: HC-600a(not_in_source)
+r422b,R-422B,GG1869,HFC-125/HFC-134a/HC-600a(55.0/42.0/3.0),100.0,True,ar6_wgi,,,,not_calculable,缺少可用成分值: HC-600a(not_in_source)
+r422b,R-422B,GG1869,HFC-125/HFC-134a/HC-600a(55.0/42.0/3.0),100.0,True,ar6_wgiii_t9,,,,not_calculable,缺少可用成分值: HC-600a(not_in_source)
+r422b,R-422B,GG1869,HFC-125/HFC-134a/HC-600a(55.0/42.0/3.0),100.0,True,ar6_errata_2025,,,,not_calculable,缺少可用成分值: HC-600a(not_in_source)
+r422c,R-422C,GG1870,HFC-125/HFC-134a/HC-600a(82.0/15.0/3.0),100.0,True,tw_statutory_ar5,2794.4,2794.4,0.0,derived_ok,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）
+r422c,R-422C,GG1870,HFC-125/HFC-134a/HC-600a(82.0/15.0/3.0),100.0,True,ar4,,,,not_calculable,缺少可用成分值: HC-600a(not_in_source)
+r422c,R-422C,GG1870,HFC-125/HFC-134a/HC-600a(82.0/15.0/3.0),100.0,True,ar5,,,,not_calculable,缺少可用成分值: HC-600a(not_in_source)
+r422c,R-422C,GG1870,HFC-125/HFC-134a/HC-600a(82.0/15.0/3.0),100.0,True,ar6_wgi,,,,not_calculable,缺少可用成分值: HC-600a(not_in_source)
+r422c,R-422C,GG1870,HFC-125/HFC-134a/HC-600a(82.0/15.0/3.0),100.0,True,ar6_wgiii_t9,,,,not_calculable,缺少可用成分值: HC-600a(not_in_source)
+r422c,R-422C,GG1870,HFC-125/HFC-134a/HC-600a(82.0/15.0/3.0),100.0,True,ar6_errata_2025,,,,not_calculable,缺少可用成分值: HC-600a(not_in_source)
+r500,R-500,GG1871,CFC-12/HFC-152a(73.8/26.2),100.0,True,tw_statutory_ar5,36.156,36.156,0.0,derived_ok,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）
+r500,R-500,GG1871,CFC-12/HFC-152a(73.8/26.2),100.0,True,ar4,8076.688,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r500,R-500,GG1871,CFC-12/HFC-152a(73.8/26.2),100.0,True,ar5,7563.756,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r500,R-500,GG1871,CFC-12/HFC-152a(73.8/26.2),100.0,True,ar6_wgi,9267.968,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r500,R-500,GG1871,CFC-12/HFC-152a(73.8/26.2),100.0,True,ar6_wgiii_t9,,,,not_calculable,缺少可用成分值: CFC-12(not_in_source)
+r500,R-500,GG1871,CFC-12/HFC-152a(73.8/26.2),100.0,True,ar6_errata_2025,8897.396,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r501,R-501,GG1872,HCFC-22/CFC-12 (75.0/25.0),100.0,True,tw_statutory_ar5,0.0,,,derived_ok,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）
+r501,R-501,GG1872,HCFC-22/CFC-12 (75.0/25.0),100.0,True,ar4,4082.5,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r501,R-501,GG1872,HCFC-22/CFC-12 (75.0/25.0),100.0,True,ar5,3870.0,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r501,R-501,GG1872,HCFC-22/CFC-12 (75.0/25.0),100.0,True,ar6_wgi,4595.0,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r501,R-501,GG1872,HCFC-22/CFC-12 (75.0/25.0),100.0,True,ar6_wgiii_t9,,,,not_calculable,"缺少可用成分值: HCFC-22(not_in_source), CFC-12(not_in_source)"
+r501,R-501,GG1872,HCFC-22/CFC-12 (75.0/25.0),100.0,True,ar6_errata_2025,4417.5,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r502,R-502,GG1873,HCFC-22/CFC-115 (48.8/51.2),100.0,True,tw_statutory_ar5,0.0,,,derived_ok,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）
+r502,R-502,GG1873,HCFC-22/CFC-115 (48.8/51.2),100.0,True,ar4,4656.72,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r502,R-502,GG1873,HCFC-22/CFC-115 (48.8/51.2),100.0,True,ar5,4785.92,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r502,R-502,GG1873,HCFC-22/CFC-115 (48.8/51.2),100.0,True,ar6_wgi,5871.68,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r502,R-502,GG1873,HCFC-22/CFC-115 (48.8/51.2),100.0,True,ar6_wgiii_t9,,,,not_calculable,"缺少可用成分值: HCFC-22(not_in_source), CFC-115(not_in_source)"
+r502,R-502,GG1873,HCFC-22/CFC-115 (48.8/51.2),100.0,True,ar6_errata_2025,5658.32,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r503,R-503,GG1874,HFC-23/CFC-13(40.1/59.9),100.0,True,tw_statutory_ar5,4972.4,4972.4,0.0,derived_ok,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）
+r503,R-503,GG1874,HFC-23/CFC-13(40.1/59.9),100.0,True,ar4,14560.4,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r503,R-503,GG1874,HFC-23/CFC-13(40.1/59.9),100.0,True,ar5,13298.5,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r503,R-503,GG1874,HFC-23/CFC-13(40.1/59.9),100.0,True,ar6_wgi,15558.4,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r503,R-503,GG1874,HFC-23/CFC-13(40.1/59.9),100.0,True,ar6_wgiii_t9,,,,not_calculable,缺少可用成分值: CFC-13(not_in_source)
+r503,R-503,GG1874,HFC-23/CFC-13(40.1/59.9),100.0,True,ar6_errata_2025,14998.5,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r504,R-504,GG1875,HFC-32/CFC-115(48.2/51.8),100.0,True,tw_statutory_ar5,326.314,326.314,0.0,derived_ok,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）
+r504,R-504,GG1875,HFC-32/CFC-115(48.2/51.8),100.0,True,ar4,4143.01,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r504,R-504,GG1875,HFC-32/CFC-115(48.2/51.8),100.0,True,ar5,4299.374,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r504,R-504,GG1875,HFC-32/CFC-115(48.2/51.8),100.0,True,ar6_wgi,5344.422,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r504,R-504,GG1875,HFC-32/CFC-115(48.2/51.8),100.0,True,ar6_wgiii_t9,,,,not_calculable,缺少可用成分值: CFC-115(not_in_source)
+r504,R-504,GG1875,HFC-32/CFC-115(48.2/51.8),100.0,True,ar6_errata_2025,5149.626,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r505,R-505,GG1876,CFC-12/HCFC-31 (78.0/22.0),100.0,True,tw_statutory_ar5,0.0,,,derived_ok,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）
+r505,R-505,GG1876,CFC-12/HCFC-31 (78.0/22.0),100.0,True,ar4,,,,not_calculable,缺少可用成分值: HCFC-31(not_in_source)
+r505,R-505,GG1876,CFC-12/HCFC-31 (78.0/22.0),100.0,True,ar5,,,,not_calculable,缺少可用成分值: HCFC-31(not_in_source)
+r505,R-505,GG1876,CFC-12/HCFC-31 (78.0/22.0),100.0,True,ar6_wgi,9767.468,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r505,R-505,GG1876,CFC-12/HCFC-31 (78.0/22.0),100.0,True,ar6_wgiii_t9,,,,not_calculable,"缺少可用成分值: CFC-12(not_in_source), HCFC-31(not_in_source)"
+r505,R-505,GG1876,CFC-12/HCFC-31 (78.0/22.0),100.0,True,ar6_errata_2025,9376.852,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r506,R-506,GG1877,CFC-31/CFC-114 (55.1/44.9),100.0,True,tw_statutory_ar5,0.0,,,derived_ok,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）
+r506,R-506,GG1877,CFC-31/CFC-114 (55.1/44.9),100.0,True,ar4,,,,not_calculable,缺少可用成分值: CFC-31(not_in_source)
+r506,R-506,GG1877,CFC-31/CFC-114 (55.1/44.9),100.0,True,ar5,,,,not_calculable,缺少可用成分值: CFC-31(not_in_source)
+r506,R-506,GG1877,CFC-31/CFC-114 (55.1/44.9),100.0,True,ar6_wgi,4277.8194,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r506,R-506,GG1877,CFC-31/CFC-114 (55.1/44.9),100.0,True,ar6_wgiii_t9,,,,not_calculable,"缺少可用成分值: CFC-31(not_in_source), CFC-114(not_in_source)"
+r506,R-506,GG1877,CFC-31/CFC-114 (55.1/44.9),100.0,True,ar6_errata_2025,4123.6166,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r508a,R-508A,GG1879,HFC-23/PFC-116(39.0/61.0),100.0,True,tw_statutory_ar5,11607.0,11607,0.0,derived_ok,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）
+r508a,R-508A,GG1879,HFC-23/PFC-116(39.0/61.0),100.0,True,ar4,13214.0,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r508a,R-508A,GG1879,HFC-23/PFC-116(39.0/61.0),100.0,True,ar5,11607.0,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r508a,R-508A,GG1879,HFC-23/PFC-116(39.0/61.0),100.0,True,ar6_wgi,13258.0,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r508a,R-508A,GG1879,HFC-23/PFC-116(39.0/61.0),100.0,True,ar6_wgiii_t9,13260.2,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r508a,R-508A,GG1879,HFC-23/PFC-116(39.0/61.0),100.0,True,ar6_errata_2025,12819.0,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r508b,R-508B,GG1880,HFC-23/PFC-116(46.0/54.0),100.0,True,tw_statutory_ar5,11698.0,11698,0.0,derived_ok,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）
+r508b,R-508B,GG1880,HFC-23/PFC-116(46.0/54.0),100.0,True,ar4,13396.0,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r508b,R-508B,GG1880,HFC-23/PFC-116(46.0/54.0),100.0,True,ar5,11698.0,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r508b,R-508B,GG1880,HFC-23/PFC-116(46.0/54.0),100.0,True,ar6_wgi,13412.0,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r508b,R-508B,GG1880,HFC-23/PFC-116(46.0/54.0),100.0,True,ar6_wgiii_t9,13412.8,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r508b,R-508B,GG1880,HFC-23/PFC-116(46.0/54.0),100.0,True,ar6_errata_2025,12966.0,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r509a,R-509A,GG1881,HCFC-22/PFC-218(44.0/56.0),100.0,True,tw_statutory_ar5,4984.0,4984,0.0,derived_ok,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）
+r509a,R-509A,GG1881,HCFC-22/PFC-218(44.0/56.0),100.0,True,ar4,5741.2,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r509a,R-509A,GG1881,HCFC-22/PFC-218(44.0/56.0),100.0,True,ar5,5758.4,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r509a,R-509A,GG1881,HCFC-22/PFC-218(44.0/56.0),100.0,True,ar6_wgi,6064.8,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r509a,R-509A,GG1881,HCFC-22/PFC-218(44.0/56.0),100.0,True,ar6_wgiii_t9,,,,not_calculable,缺少可用成分值: HCFC-22(not_in_source)
+r509a,R-509A,GG1881,HCFC-22/PFC-218(44.0/56.0),100.0,True,ar6_errata_2025,5843.6,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r448a,R-448A,,HFC-32/HFC-125/HFC-134a/HFO-1234yf/HFO-1234ze(E) (26.0/26.0/21.0/20.0/7.0),100.0,True,tw_statutory_ar5,1273.22,,,derived_with_lt1_qualitative,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）；含 <1 定性成分僅計已量化成分
+r448a,R-448A,,HFC-32/HFC-125/HFC-134a/HFO-1234yf/HFO-1234ze(E) (26.0/26.0/21.0/20.0/7.0),100.0,True,ar4,,,,not_calculable,"缺少可用成分值: HFO-1234yf(not_in_source), HFO-1234ze(E)(not_in_source)"
+r448a,R-448A,,HFC-32/HFC-125/HFC-134a/HFO-1234yf/HFO-1234ze(E) (26.0/26.0/21.0/20.0/7.0),100.0,True,ar5,,,,not_calculable,"缺少可用成分值: HFO-1234yf(verified), HFO-1234ze(E)(verified)"
+r448a,R-448A,,HFC-32/HFC-125/HFC-134a/HFO-1234yf/HFO-1234ze(E) (26.0/26.0/21.0/20.0/7.0),100.0,True,ar6_wgi,1494.3561,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r448a,R-448A,,HFC-32/HFC-125/HFC-134a/HFO-1234yf/HFO-1234ze(E) (26.0/26.0/21.0/20.0/7.0),100.0,True,ar6_wgiii_t9,,,,not_calculable,"缺少可用成分值: HFO-1234yf(not_in_source), HFO-1234ze(E)(not_in_source)"
+r448a,R-448A,,HFC-32/HFC-125/HFC-134a/HFO-1234yf/HFO-1234ze(E) (26.0/26.0/21.0/20.0/7.0),100.0,True,ar6_errata_2025,1440.5998,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r449a,R-449A,,HFC-32/HFC-125/HFC-134a/HFO-1234yf (24.3/24.7/25.7/25.3),100.0,True,tw_statutory_ar5,1281.601,,,derived_with_lt1_qualitative,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）；含 <1 定性成分僅計已量化成分
+r449a,R-449A,,HFC-32/HFC-125/HFC-134a/HFO-1234yf (24.3/24.7/25.7/25.3),100.0,True,ar4,,,,not_calculable,缺少可用成分值: HFO-1234yf(not_in_source)
+r449a,R-449A,,HFC-32/HFC-125/HFC-134a/HFO-1234yf (24.3/24.7/25.7/25.3),100.0,True,ar5,,,,not_calculable,缺少可用成分值: HFO-1234yf(verified)
+r449a,R-449A,,HFC-32/HFC-125/HFC-134a/HFO-1234yf (24.3/24.7/25.7/25.3),100.0,True,ar6_wgi,1504.4698,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r449a,R-449A,,HFC-32/HFC-125/HFC-134a/HFO-1234yf (24.3/24.7/25.7/25.3),100.0,True,ar6_wgiii_t9,,,,not_calculable,缺少可用成分值: HFO-1234yf(not_in_source)
+r449a,R-449A,,HFC-32/HFC-125/HFC-134a/HFO-1234yf (24.3/24.7/25.7/25.3),100.0,True,ar6_errata_2025,1450.1312,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r452a,R-452A,,HFC-32/HFC-125/HFO-1234yf (11.0/59.0/30.0),100.0,True,tw_statutory_ar5,1944.77,,,derived_with_lt1_qualitative,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）；含 <1 定性成分僅計已量化成分
+r452a,R-452A,,HFC-32/HFC-125/HFO-1234yf (11.0/59.0/30.0),100.0,True,ar4,,,,not_calculable,缺少可用成分值: HFO-1234yf(not_in_source)
+r452a,R-452A,,HFC-32/HFC-125/HFO-1234yf (11.0/59.0/30.0),100.0,True,ar5,,,,not_calculable,缺少可用成分值: HFO-1234yf(verified)
+r452a,R-452A,,HFC-32/HFC-125/HFO-1234yf (11.0/59.0/30.0),100.0,True,ar6_wgi,2291.5603,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r452a,R-452A,,HFC-32/HFC-125/HFO-1234yf (11.0/59.0/30.0),100.0,True,ar6_wgiii_t9,,,,not_calculable,缺少可用成分值: HFO-1234yf(not_in_source)
+r452a,R-452A,,HFC-32/HFC-125/HFO-1234yf (11.0/59.0/30.0),100.0,True,ar6_errata_2025,2211.7749,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r454b,R-454B,,HFC-32/HFO-1234yf (68.9/31.1),100.0,True,tw_statutory_ar5,466.453,,,derived_with_lt1_qualitative,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）；含 <1 定性成分僅計已量化成分
+r454b,R-454B,,HFC-32/HFO-1234yf (68.9/31.1),100.0,True,ar4,,,,not_calculable,缺少可用成分值: HFO-1234yf(not_in_source)
+r454b,R-454B,,HFC-32/HFO-1234yf (68.9/31.1),100.0,True,ar5,,,,not_calculable,缺少可用成分值: HFO-1234yf(verified)
+r454b,R-454B,,HFC-32/HFO-1234yf (68.9/31.1),100.0,True,ar6_wgi,531.3748,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r454b,R-454B,,HFC-32/HFO-1234yf (68.9/31.1),100.0,True,ar6_wgiii_t9,,,,not_calculable,缺少可用成分值: HFO-1234yf(not_in_source)
+r454b,R-454B,,HFC-32/HFO-1234yf (68.9/31.1),100.0,True,ar6_errata_2025,512.0772,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r513a,R-513A,,HFO-1234yf/HFC-134a (56.0/44.0),100.0,True,tw_statutory_ar5,572.0,,,derived_with_lt1_qualitative,臺灣法定 AR5 認列重算（非氣候法成分計 0，保留原質量分率不正規化）；含 <1 定性成分僅計已量化成分
+r513a,R-513A,,HFO-1234yf/HFC-134a (56.0/44.0),100.0,True,ar4,,,,not_calculable,缺少可用成分值: HFO-1234yf(not_in_source)
+r513a,R-513A,,HFO-1234yf/HFC-134a (56.0/44.0),100.0,True,ar5,,,,not_calculable,缺少可用成分值: HFO-1234yf(verified)
+r513a,R-513A,,HFO-1234yf/HFC-134a (56.0/44.0),100.0,True,ar6_wgi,673.4806,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算
+r513a,R-513A,,HFO-1234yf/HFC-134a (56.0/44.0),100.0,True,ar6_wgiii_t9,,,,not_calculable,缺少可用成分值: HFO-1234yf(not_in_source)
+r513a,R-513A,,HFO-1234yf/HFC-134a (56.0/44.0),100.0,True,ar6_errata_2025,647.0705,,,derived_ok,Σ(w_i × GWP_i) 精準加權計算

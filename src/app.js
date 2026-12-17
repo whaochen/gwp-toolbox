@@ -614,6 +614,14 @@ async function init() {
   // Tab bindings
   document.getElementById("tab-btn-query").onclick = () => switchTab("query");
   document.getElementById("tab-btn-guide").onclick = () => switchTab("guide");
+  const atlasLink = document.getElementById("atlas-card-link");
+  if (atlasLink) {
+    atlasLink.onclick = (e) => {
+      e.preventDefault();
+      switchTab("guide");
+      document.getElementById("sec-diff")?.scrollIntoView({ behavior: "smooth" });
+    };
+  }
   if (location.hash === "#guide") switchTab("guide");
 
   // Search & Filters

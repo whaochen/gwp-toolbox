@@ -60,25 +60,76 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-/* Header & Navigation */
+/* Header & Dual-Layer Hao Element Banner */
 .site-header {
   position: sticky;
   top: 0;
   z-index: 40;
   background: var(--surface);
   border-bottom: 1px solid var(--border);
-  box-shadow: 0 1px 6px rgba(15, 23, 42, 0.04);
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
 }
 
-.header-inner {
+.hao-banner-grid {
   max-width: 1440px;
   margin: 0 auto;
   padding: 12px 24px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 310px;
+  gap: 20px;
+  align-items: stretch;
+}
+
+.hao-banner-left {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+  min-width: 0;
+}
+
+.hao-layer-top {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
+  gap: 12px;
+}
+
+.hao-layer-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+}
+
+.hao-metrics-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.hao-metric-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 11px;
+  border-radius: 999px;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  font-size: 12px;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.hao-metric-pill strong {
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
 }
 
 .brand {
@@ -87,22 +138,50 @@ body {
   gap: 12px;
 }
 
-.brand-badge {
-  width: 38px;
-  height: 38px;
-  border-radius: 10px;
-  background: linear-gradient(135deg, var(--primary), var(--accent));
+.element-tile {
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  background: linear-gradient(155deg, #1b2214, #0b1120);
+  border: 1.5px solid #ffd740;
+  box-shadow: 0 0 12px rgba(255, 215, 64, 0.25), inset 0 0 8px rgba(255, 215, 64, 0.14);
   color: #fff;
-  font-weight: 800;
-  font-size: 14px;
-  display: grid;
-  place-items: center;
-  letter-spacing: 0.5px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+.element-tile .el-num {
+  position: absolute;
+  top: 4px;
+  left: 6px;
+  font-size: 9px;
+  font-weight: 700;
+  color: #ffd740;
+  font-family: var(--font-mono);
+}
+
+.element-tile .el-sym {
+  font-size: 19px;
+  font-weight: 900;
+  letter-spacing: -0.5px;
+  margin-top: 3px;
+}
+
+.element-tile .el-name {
+  font-size: 8px;
+  color: #fde68a;
+  letter-spacing: 0.3px;
+  margin-top: 1px;
 }
 
 .brand-title {
   font-size: 17px;
-  font-weight: 700;
+  font-weight: 800;
   margin: 0;
   line-height: 1.25;
 }
@@ -110,7 +189,128 @@ body {
 .brand-sub {
   font-size: 12px;
   color: var(--text-subtle);
-  margin: 0;
+  margin: 2px 0 0 0;
+}
+
+/* Right Animated Atlas Card (對標 環策晧脈 PULSE ATLAS) */
+.atlas-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: radial-gradient(circle at 72% 40%, rgba(255, 215, 64, 0.14), transparent 55%),
+              radial-gradient(circle at 25% 60%, rgba(16, 185, 129, 0.14), transparent 55%),
+              #071412;
+  border: 1px solid rgba(255, 215, 64, 0.32);
+  border-radius: 14px;
+  padding: 10px 14px;
+  color: #e2e8f0;
+  text-decoration: none;
+  box-shadow: 0 6px 20px rgba(7, 20, 18, 0.28);
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.atlas-card:hover {
+  transform: translateY(-1px);
+  border-color: #ffd740;
+  box-shadow: 0 8px 24px rgba(255, 215, 64, 0.2);
+}
+
+.atlas-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 1px;
+  color: #a7f3d0;
+}
+
+.atlas-live-dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #ffd740;
+  box-shadow: 0 0 8px #ffd740;
+  margin-right: 6px;
+  animation: atlas-pulse 2.2s ease-in-out infinite;
+}
+
+.atlas-live-pill {
+  font-size: 9.5px;
+  font-weight: 700;
+  padding: 1px 7px;
+  border-radius: 999px;
+  border: 1px solid rgba(167, 243, 208, 0.45);
+  color: #6ee7b7;
+  background: rgba(16, 185, 129, 0.14);
+}
+
+.atlas-svg {
+  width: 100%;
+  height: 54px;
+  display: block;
+  margin: 2px 0;
+}
+
+.atlas-arc {
+  fill: none;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-dasharray: 4 4;
+  animation: atlas-flow 12s linear infinite;
+}
+
+.atlas-arc-gold {
+  fill: none;
+  stroke: #ffd740;
+  stroke-width: 1.6;
+  stroke-dasharray: 3 5;
+  animation: atlas-flow-rev 10s linear infinite;
+}
+
+.atlas-node-ring {
+  animation: atlas-node-glow 3s ease-in-out infinite;
+}
+
+.atlas-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 11px;
+  color: #94a3b8;
+}
+
+.atlas-foot .atlas-arrow {
+  color: #ffd740;
+  font-weight: 800;
+}
+
+@keyframes atlas-pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.45; transform: scale(0.85); }
+}
+
+@keyframes atlas-flow {
+  from { stroke-dashoffset: 64; }
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes atlas-flow-rev {
+  from { stroke-dashoffset: 0; }
+  to { stroke-dashoffset: 64; }
+}
+
+@keyframes atlas-node-glow {
+  0%, 100% { opacity: 0.85; }
+  50% { opacity: 1; }
+}
+
+@media (max-width: 1080px) {
+  .hao-banner-grid { grid-template-columns: 1fr; }
+  .atlas-card { display: none; }
 }
 
 .nav-controls {
